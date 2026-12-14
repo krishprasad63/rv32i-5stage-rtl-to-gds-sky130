@@ -1,0 +1,23 @@
+{
+  "DESIGN_NAME": "riscv",
+  "VERILOG_FILES": [
+    "dir::../../Design Sources/alu_riscv.v",
+    "dir::../../Design Sources/control_unit.v",
+    "dir::../../Design Sources/decode_stage.v",
+    "dir::../../Design Sources/ex_mem_register.v",
+    "dir::../../Design Sources/execute_stage.v",
+    "dir::../../Design Sources/fetch_stage.v",
+    "dir::../../Design Sources/forwarding_unit.v",
+    "dir::../../Design Sources/hazard_detection_unit.v",
+    "dir::../../Design Sources/id_ex_register.v",
+    "dir::../../Design Sources/if_id_register.v",
+    "dir::../../Design Sources/instruction_memory.v",
+    "dir::../../Design Sources/mem_wb_register.v",
+    "dir::../../Design Sources/memory_stage.v",
+    "dir::../../Design Sources/program_counter.v",
+    "dir::../../Design Sources/riscv.v",
+    "dir::../../Design Sources/shift_add_mul.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 50
+}
