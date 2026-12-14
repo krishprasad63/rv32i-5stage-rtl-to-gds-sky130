@@ -1,0 +1,38 @@
+
+========================================
+        COMPARE SWAP TEST REPORT
+========================================
+
+Registers
+x1 = 10
+x2 = 40
+x3 = 10
+
+Memory
+MEM[0] = 10
+MEM[1] = 40
+
+EXPECTED
+x2     = 40
+x3     = 10
+MEM[0] = 10
+MEM[1] = 40
+
+RESULT : PASS
+
+========================================
+        PIPELINE STATISTICS
+========================================
+Total Cycles          : 40
+Instructions Fetched  : 40
+Register Writes       : 16
+Memory Reads          : 2
+Memory Writes         : 4
+Branch Instructions   : 11
+Branches Taken        : 9
+Forwarding Events     : 4
+Pipeline Stalls       : 1
+Pipeline Flushes      : 9
+========================================
+
+tb_compare_swap.v:319: $finish called at 640000 (1ps)

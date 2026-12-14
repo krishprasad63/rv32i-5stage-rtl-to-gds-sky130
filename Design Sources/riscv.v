@@ -45,6 +45,9 @@ module riscv(
     // folllowing will be updated from execute stage
     wire branch_beq, branch_bneq, branch_bge, branch_blt, branch_jump;
     wire [31:0] branch_imm_address, branch_imm_address_jump;
+    // S08: jumps (JAL/JALR) are not implemented yet; tie off so no wire is undriven
+    assign branch_jump = 1'b0;
+    assign branch_imm_address_jump = 32'b0;
     
     wire [31:0] ex_branch_imm;
     wire [31:0] branch_target;

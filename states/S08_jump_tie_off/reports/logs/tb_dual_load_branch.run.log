@@ -1,0 +1,19 @@
+
+======================================
+   DUAL LOAD -> BRANCH TEST REPORT
+======================================
+
+EXPECTED
+x2 = 5
+x3 = 10
+x4 = 0
+x5 = 222
+
+OBSERVED
+x2 = 5
+x3 = 10
+x4 = 0
+x5 = 222
+
+RESULT : PASS
+../Testbenches/tb_dual_load_branch.v:188: $finish called at 475000 (1ps)
