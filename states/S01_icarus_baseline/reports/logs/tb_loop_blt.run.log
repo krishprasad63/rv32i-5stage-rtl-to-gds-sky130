@@ -1,0 +1,15 @@
+
+========================================
+        SIMPLE LOOP TEST
+========================================
+x1 = 5
+x2 = 5
+x3 = 123
+
+EXPECTED
+x1 = 5
+x2 = 5
+x3 = 123
+
+RESULT : PASS
+../Testbenches/tb_loop_blt.v:126: $finish called at 545000 (1ps)
