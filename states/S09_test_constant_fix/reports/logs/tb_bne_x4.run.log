@@ -1,0 +1,93 @@
+PC=00000000  x4=         0
+ex_pc=00000000 ex_branch_imm=00000004 target=00000004 bne=0
+--------------------------------
+PC=00000004  x4=         5
+ex_pc=00000000 ex_branch_imm=00000004 target=00000004 bne=0
+--------------------------------
+PC=00000008  x4=         5
+ex_pc=00000000 ex_branch_imm=00000004 target=00000004 bne=0
+--------------------------------
+PC=0000000c  x4=         5
+ex_pc=00000004 ex_branch_imm=00000000 target=00000004 bne=0
+--------------------------------
+PC=00000010  x4=         5
+ex_pc=00000008 ex_branch_imm=00000000 target=00000008 bne=0
+--------------------------------
+PC=00000014  x4=         5
+ex_pc=0000000c ex_branch_imm=00000000 target=0000000c bne=0
+--------------------------------
+PC=00000018  x4=         5
+ex_pc=00000010 ex_branch_imm=00000000 target=00000010 bne=0
+--------------------------------
+PC=0000001c  x4=         5
+ex_pc=00000014 ex_branch_imm=fffff7e4 target=fffff7f8 bne=0
+--------------------------------
+PC=00000020  x4=         5
+ex_pc=00000018 ex_branch_imm=fffffffc target=00000014 bne=1
+--------------------------------
+PC=00000014  x4=         5
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=00000018  x4=         4
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=0000001c  x4=         4
+ex_pc=00000014 ex_branch_imm=fffff7e4 target=fffff7f8 bne=0
+--------------------------------
+PC=00000020  x4=         4
+ex_pc=00000018 ex_branch_imm=fffffffc target=00000014 bne=1
+--------------------------------
+PC=00000014  x4=         4
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=00000018  x4=         3
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=0000001c  x4=         3
+ex_pc=00000014 ex_branch_imm=fffff7e4 target=fffff7f8 bne=0
+--------------------------------
+PC=00000020  x4=         3
+ex_pc=00000018 ex_branch_imm=fffffffc target=00000014 bne=1
+--------------------------------
+PC=00000014  x4=         3
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=00000018  x4=         2
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=0000001c  x4=         2
+ex_pc=00000014 ex_branch_imm=fffff7e4 target=fffff7f8 bne=0
+--------------------------------
+PC=00000020  x4=         2
+ex_pc=00000018 ex_branch_imm=fffffffc target=00000014 bne=1
+--------------------------------
+PC=00000014  x4=         2
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=00000018  x4=         1
+ex_pc=00000000 ex_branch_imm=00000000 target=00000000 bne=0
+--------------------------------
+PC=0000001c  x4=         1
+ex_pc=00000014 ex_branch_imm=fffff7e4 target=fffff7f8 bne=0
+--------------------------------
+PC=00000020  x4=         1
+ex_pc=00000018 ex_branch_imm=fffffffc target=00000014 bne=0
+--------------------------------
+PC=00000024  x4=         1
+ex_pc=0000001c ex_branch_imm=xxxxxxxX target=xxxxxxxx bne=0
+--------------------------------
+PC=00000028  x4=         0
+ex_pc=00000020 ex_branch_imm=xxxxxxxX target=xxxxxxxx bne=0
+--------------------------------
+PC=0000002c  x4=         0
+ex_pc=00000024 ex_branch_imm=xxxxxxxX target=xxxxxxxx bne=0
+--------------------------------
+PC=00000030  x4=         0
+ex_pc=00000028 ex_branch_imm=xxxxxxxX target=xxxxxxxx bne=0
+--------------------------------
+--------------------------------
+FINAL
+--------------------------------
+x4 =          0
+PASS
+../Testbenches/tb_bne_x4.v:122: $finish called at 380000 (1ps)

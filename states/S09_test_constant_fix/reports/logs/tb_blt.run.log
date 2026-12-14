@@ -1,0 +1,25 @@
+
+========================================
+          BLT TEST REPORT
+========================================
+
+Registers
+x2 = 40
+x3 = 10
+x4 = 111
+x5 = 222
+
+EXPECTED
+x2 = 40
+x3 = 10
+x4 = 111
+x5 = 222
+
+RESULT : PASS
+
+Current PC         = 20
+IF Instruction     = 00000013
+EX Instruction     = 00000013
+Branch BLT         = 0
+EX ALU Result      = 0
+tb_blt.v:184: $finish called at 455000 (1ps)

@@ -175,7 +175,7 @@ module tb_bubble_sort_v2;
         load_instruction(32'd 76, 32'h00A28733);  // add x14, x5, x10
         load_instruction(32'd 80, 32'h00072603);  // lw  x12, 0(x14)
         load_instruction(32'd 84, 32'h00472683);  // lw  x13, 4(x14)
-        load_instruction(32'd 88, 32'h00C6D263);  // bge x13, x12, NO_SWAP
+        load_instruction(32'd 88, 32'h00C6D663);  // bge x13, x12, NO_SWAP
  
         // --------------------------------------------------------
         // Swap
