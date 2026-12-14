@@ -1,0 +1,21 @@
+
+========================================
+      BRANCH FLUSH TEST REPORT
+========================================
+
+EXPECTED
+x1 = 5
+x2 = 5
+x3 = 0
+x4 = 0
+x5 = 300
+
+OBSERVED
+x1 = 5
+x2 = 5
+x3 = 0
+x4 = 0
+x5 = 300
+
+RESULT : PASS
+../Testbenches/tb_branch_flush.v:146: $finish called at 480000 (1ps)

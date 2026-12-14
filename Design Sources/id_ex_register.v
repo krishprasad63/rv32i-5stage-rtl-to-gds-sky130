@@ -83,7 +83,34 @@ module id_ex_register(
 
     always @(posedge clk or posedge reset)
     begin
-        if (reset || flush) begin
+        if (reset) begin
+            /* On reset, clear all control signals and 
+            data to a known safe state (like a NOP)*/
+            out_alu_op      <= 7'b0;
+            out_alu_src     <= 1'b0;
+            out_mem_read    <= 1'b0;
+            out_mem_write   <= 1'b0;
+            out_mem_to_reg  <= 1'b0;
+            out_reg_write   <= 1'b0;
+            out_beq_control <= 1'b0;
+            out_bneq_control<= 1'b0;
+            out_blt_control <= 1'b0;
+            out_bge_control <= 1'b0;
+            
+            out_read_data_1 <= 32'b0;
+            out_read_data_2 <= 32'b0;
+            out_imm         <= 32'b0;
+            out_rd          <= 5'b0;
+            out_funct7      <= 7'b0;
+            out_funct3      <= 3'b0;
+            out_rs1 <= 5'b0;
+            out_rs2 <= 5'b0;
+            
+            out_branch_imm  <= 32'b0;
+            out_instruction <= 32'h00000013;   // optional but recommended
+            out_pc          <= 32'b0;
+        end
+        else if (flush) begin
             /* On reset, clear all control signals and 
             data to a known safe state (like a NOP)*/
             out_alu_op      <= 7'b0;

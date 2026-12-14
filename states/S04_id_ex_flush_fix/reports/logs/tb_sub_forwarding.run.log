@@ -1,0 +1,17 @@
+
+========================================
+      SUB FORWARDING TEST REPORT
+========================================
+
+EXPECTED
+x20 = 5
+x21 = 4
+x22 = 3
+
+OBSERVED
+x20 = 5
+x21 = 4
+x22 = 3
+
+RESULT : PASS
+../Testbenches/tb_sub_forwarding.v:172: $finish called at 335000 (1ps)
