@@ -1,0 +1,255 @@
+== 1 setting names
+      1 "CTS_MACRO_CLUSTERING_MAX_DIAMETER"
+      1 "CTS_MACRO_CLUSTERING_SIZE"
+      3 "DIE_AREA"
+      3 "FP_CORE_UTIL"
+      4 "FP_MACRO_HORIZONTAL_HALO"
+      4 "FP_MACRO_VERTICAL_HALO"
+      2 "FP_PDN_ENABLE_MACROS_GRID"
+      1 "FP_PDN_HORIZONTAL_HALO"
+      2 "FP_PDN_MACRO_HOOKS"
+      1 "FP_PDN_VERTICAL_HALO"
+      1 "FP_SIZING"
+      3 "FP_TAP_HORIZONTAL_HALO"
+      3 "FP_TAP_VERTICAL_HALO"
+      2 "GRT_MACRO_EXTENSION"
+      1 "__MACRO_GDS"
+      2 "MACRO_GDS_FILES"
+      1 "MACRO_LEFS"
+      1 "_MACRO_LIBS"
+      1 "_MACRO_NAME_IN"
+      3 "MACRO_PLACEMENT_CFG"
+      9 "MACROS"
+      2 "MAGIC_MACRO_STD_CELL_SOURCE"
+      2 "PDN_CONNECT_MACROS_TO_GRID"
+      2 "PDN_HORIZONTAL_HALO"
+      2 "PDN_MACRO_CONNECTIONS"
+      2 "PDN_VERTICAL_HALO"
+      2 "STA_MACRO_PRIORITIZE_NL"
+== 2 Instance class
+    :param step: The number of microns to increase the coordinates by when placing each instance in this
+    array.
+    :param dimensions: Specified as (rows, columns) that define this array.
+    """
+
+    offset: Tuple[Decimal, Decimal]
+    step: Tuple[Decimal, Decimal]
+    dimensions: Tuple[int, int]
+
+
+@dataclass
+class Instance:
+    """
+    Location information for an instance of a cell or macro.
+
+    :param location: The physical co-ordinates of the object's origin. Leave
+        empty for automatic placement.
+    :param orientation: The orientation of the object's placement. 'N'/'R0' by default.
+    :param array: If specified, this macro instance will be placed in an array pattern.
+    """
+
+    location: Optional[Tuple[Decimal, Decimal]]
+    orientation: Optional[Orientation]
+
+    # specify as None by default, as this is a new change, and so we don't break existing tests
+    array: Optional[InstanceArray] = None
+
+
+@dataclass
+== 3 OpenROAD step ids
+id = "OpenROAD.CheckSDCFiles"
+id = "OpenROAD.STAMidPNR"
+id = "OpenROAD.CheckMacroInstances"
+id = "OpenROAD.STAPrePNR"
+id = "OpenROAD.STAPostPNR"
+id = "OpenROAD.Floorplan"
+id = "OpenROAD.PadRing"
+id = "OpenROAD.IOPlacement"
+id = "OpenROAD.TapEndcapInsertion"
+id = "OpenROAD.UnplaceAll"
+id = "OpenROAD.GeneratePDN"
+id = "OpenROAD.GlobalPlacement"
+id = "OpenROAD.GlobalPlacementSkipIO"
+id = "OpenROAD.DetailedPlacement"
+id = "OpenROAD.CheckAntennas"
+id = "OpenROAD.GlobalRouting"
+id = "OpenROAD.DiodeInsertion"
+id = "OpenROAD.RepairAntennas"
+id = "OpenROAD.DetailedRouting"
+id = "OpenROAD.LayoutSTA"
+id = "OpenROAD.FillInsertion"
+id = "OpenROAD.RCX"
+id = "OpenROAD.IRDropReport"
+id = "OpenROAD.CutRows"
+id = "OpenROAD.WriteViews"
+id = "OpenROAD.WriteCDL"
+id = "OpenROAD.CTS"
+id = "OpenROAD.RepairDesignPostGPL"
+id = "OpenROAD.RepairDesign"
+id = "OpenROAD.RepairDesignPostGRT"
+id = "OpenROAD.ResizerTimingPostCTS"
+id = "OpenROAD.ResizerTimingPostGRT"
+id = "OpenROAD.DEFtoODB"
+id = "OpenROAD.OpenGUI"
+id = "OpenROAD.DumpRCValues"
+== 4 macro lines in openroad.py
+58:from ..config import Macro, Variable
+121:def pdn_macro_migrator(x):
+257:            "PDN_CONNECT_MACROS_TO_GRID",
+259:            "Enables the connection of macros to the top level power grid.",
+261:            deprecated_names=["FP_PDN_ENABLE_MACROS_GRID"],
+264:            "PDN_MACRO_CONNECTIONS",
+266:            "Specifies explicit power connections of internal macros to the top level power grid, in the format: regex matching macro in
+267:            deprecated_names=[("FP_PDN_MACRO_HOOKS", pdn_macro_migrator)],
+327:        lib_list += self.toolbox.get_macro_views(self.config, DesignFormat.LIB)
+331:        env["_MACRO_LIBS"] = TclStep.value_to_tcl(
+332:            self.toolbox.get_macro_views(self.config, DesignFormat.LIB)
+635:                "The configuration variable 'EXTRA_SPEFS' is deprecated. It is recommended to use the new 'MACROS' configuration variabl
+639:                    "Invalid value for 'EXTRA_SPEFS': Element count not divisible by four. It is recommended that you migrate your confi
+678:class CheckMacroInstances(OpenSTAStep):
+680:    Checks if all macro instances declared in the configuration are, in fact,
+683:    Nested macros (macros within macros) are supported provided netlist views
+684:    are available for the macro.
+687:    id = "OpenROAD.CheckMacroInstances"
+688:    name = "Check Macro Instances"
+695:            get_script_dir(), "openroad", "sta", "check_macro_instances.tcl"
+700:        macros: Optional[Dict[str, Macro]] = self.config["MACROS"]
+701:        if macros is None:
+702:            info("No macros found, skipping instance check…")
+705:        macro_instance_pairs = []
+706:        for macro_name, data in macros.items():
+708:                macro_instance_pairs.append(instance_name)
+709:                macro_instance_pairs.append(macro_name)
+711:        env["_check_macro_instances"] = TclUtils.join(macro_instance_pairs)
+725:            "STA_MACRO_PRIORITIZE_NL",
+727:            "Prioritize the use of Netlists + SPEF files over LIB files if available for Macros. Useful if extraction was done using Ope
+792:                corner, prioritize_nl=self.config["STA_MACRO_PRIORITIZE_NL"]
+900:    for standard cells and macros for multiple corners.
+902:    If timing information is not available for a Macro, the macro in question
+953:    both the top-level module and any associated macros.
+1235:            "PDN_CONNECT_MACROS_TO_GRID",
+1237:            "Enables the connection of macros to the top level power grid.",
+1239:            deprecated_names=["FP_PDN_ENABLE_MACROS_GRID"],
+1242:            "PDN_MACRO_CONNECTIONS",
+1244:            "Specifies explicit power connections of internal macros to the top level power grid, in the format: regex matching macro i
+1245:            deprecated_names=[("FP_PDN_MACRO_HOOKS", pdn_macro_migrator)],
+== 5 variable docs
+            "PDN_MACRO_CONNECTIONS",
+            Optional[List[str]],
+            "Specifies explicit power connections of internal macros to the top level power grid, in the format: regex matching ma
+            deprecated_names=[("FP_PDN_MACRO_HOOKS", pdn_macro_migrator)],
+        ),
+        Variable(
+            "PDN_ENABLE_GLOBAL_CONNECTIONS",
+            bool,
+            "Enables the creation of global connections in PDN generation.",
+            default=True,
+--
+            "PDN_MACRO_CONNECTIONS",
+            Optional[List[str]],
+            "Specifies explicit power connections of internal macros to the top level power grid, in the format: regex matching ma
+--
+            "FP_SIZING",
+            Literal["absolute", "relative"],
+            "Sizing mode for floorplanning",
+            default="relative",
+        ),
+        Variable(
+            "FP_ASPECT_RATIO",
+            Decimal,
+            "The core's aspect ratio (height / width).",
+            default=1,
+--
+        "DIE_AREA",
+        Optional[Tuple[Decimal, Decimal, Decimal, Decimal]],
+        'Specific die area to be used in floorplanning. Specified as a 4-corner rectangle "x0 y0 x1 y1".',
+        units="µm",
+    ),
+    # Exclusion Options
+    Variable(
+        "EXTRA_EXCLUDED_CELLS",
+        Optional[List[str]],
+        "Wildcards matching additional cells to exclude from both synthesis and PnR.",
+--
+            "DIE_AREA",
+            Optional[Tuple[Decimal, Decimal, Decimal, Decimal]],
+            'Specific die area to be used in floorplanning when `FP_SIZING` is set to `absolute`. Specified as a 4-corner rectangl
+--
+            "FP_CORE_UTIL",
+            Decimal,
+            "The core utilization percentage.",
+            default=50,
+            units="%",
+        ),
+        Variable(
+            "FP_OBSTRUCTIONS",
+            Optional[List[Tuple[Decimal, Decimal, Decimal, Decimal]]],
+            "Obstructions applied at floorplanning stage. Placement sites are never generated at these locations, which guarantees
+--
+                "FP_CORE_UTIL",
+                Decimal,
+                "The core utilization percentage.",
+--
+== 6 resolved values
+    "RT_MAX_LAYER": "met5",
+    "DIE_AREA": null,
+    "PDN_CONNECT_MACROS_TO_GRID": true,
+    "PDN_MACRO_CONNECTIONS": null,
+    "PDN_ENABLE_GLOBAL_CONNECTIONS": true,
+    "FP_SIZING": "relative",
+    "FP_CORE_UTIL": 50,
+    "FP_MACRO_HORIZONTAL_HALO": 10,
+    "FP_MACRO_VERTICAL_HALO": 10,
+    "PDN_OBSTRUCTIONS": null,
+    "PDN_SKIPTRIM": false,
+    "PDN_CORE_RING": false,
+    "PDN_ENABLE_RAILS": true,
+    "PDN_HORIZONTAL_HALO": 10,
+    "PDN_VERTICAL_HALO": 10,
+    "PDN_MULTILAYER": true,
+    "PDN_RAIL_OFFSET": 0,
+    "PDN_VWIDTH": 1.6,
+    "PDN_HWIDTH": 1.6,
+    "PDN_VSPACING": 1.7,
+    "PDN_HSPACING": 1.7,
+    "PDN_VPITCH": 153.6,
+    "PDN_HPITCH": 153.18,
+    "PDN_VOFFSET": 16.32,
+    "PDN_HOFFSET": 16.65,
+    "PDN_CORE_RING_VWIDTH": 1.6,
+    "PDN_CORE_RING_HWIDTH": 1.6,
+    "PDN_CORE_RING_VSPACING": 1.7,
+    "PDN_CORE_RING_HSPACING": 1.7,
+    "PDN_CORE_RING_VOFFSET": 6,
+    "PDN_CORE_RING_HOFFSET": 6,
+    "PDN_CORE_RING_CONNECT_TO_PADS": false,
+    "PDN_CORE_RING_CONNECT_TO_PAD_LAYERS": null,
+    "PDN_CORE_RING_ALLOW_OUT_OF_DIE": true,
+    "PDN_RAIL_LAYER": "met1",
+    "PDN_RAIL_WIDTH": 0.48,
+    "PDN_HORIZONTAL_LAYER": "met5",
+    "PDN_VERTICAL_LAYER": "met4",
+    "PDN_CORE_HORIZONTAL_LAYER": null,
+    "PDN_CORE_VERTICAL_LAYER": null,
+== 7 LEF sky130_sram_1kbyte_1rw1r_32x256_8
+MACRO sky130_sram_1kbyte_1rw1r_32x256_8
+   SIZE 479.78 BY 397.5 ;
+   PIN vccd1
+   PIN vssd1
+      DIRECTION INOUT ;
+         LAYER met4 ;
+         RECT  473.28 4.76 475.02 392.74 ;
+         LAYER met4 ;
+         RECT  4.76 4.76 6.5 392.74 ;
+         LAYER met3 ;
+== 7 LEF sky130_sram_2kbyte_1rw1r_32x512_8
+MACRO sky130_sram_2kbyte_1rw1r_32x512_8
+   SIZE 683.1 BY 416.54 ;
+   PIN vccd1
+   PIN vssd1
+      DIRECTION INOUT ;
+         LAYER met4 ;
+         RECT  4.76 4.76 6.5 411.78 ;
+         LAYER met4 ;
+         RECT  676.6 4.76 678.34 411.78 ;
+         LAYER met3 ;
