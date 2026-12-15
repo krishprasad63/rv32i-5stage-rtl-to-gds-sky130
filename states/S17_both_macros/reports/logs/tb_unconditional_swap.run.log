@@ -1,0 +1,24 @@
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+     UNCONDITIONAL SWAP TEST REPORT
+========================================
+
+Registers
+x1 = 10
+x2 = 40
+x3 = 10
+
+Memory
+MEM[0] = 10
+MEM[1] = 40
+
+EXPECTED
+x2 = 40
+x3 = 10
+MEM[0] = 10
+MEM[1] = 40
+
+RESULT : PASS
+========================================
+../Testbenches/tb_unconditional_swap.v:185: $finish called at 565000 (1ps)

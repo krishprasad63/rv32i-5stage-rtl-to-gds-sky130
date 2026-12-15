@@ -1,0 +1,29 @@
+tb_add_rtype               PASS
+tb_add                     PASS
+tb_array_sum               PASS
+tb_bne                     PASS
+tb_bne_x4                  PASS
+tb_branch_flush            PASS
+tb_branch_loop             NO VERDICT
+tb_bubble_sort             PASS
+tb_bubble_sort_v2          PASS
+tb_compare_loop            PASS
+tb_dual_load_branch        PASS
+tb_factorial               PASS
+tb_fibonacci               NO VERDICT
+tb_forwarding_chain        PASS
+tb_forwarding              PASS
+tb_load_use_hazard         PASS
+tb_loop_blt                PASS
+tb_loop                    PASS
+tb_lw_sw_address           PASS
+tb_lw_sw                   PASS
+tb_move                    PASS
+tb_mul_rtype               PASS
+tb_mul_x2                  PASS
+tb_riscv                   NO VERDICT
+tb_sub_forwarding          PASS
+tb_unconditional_swap      PASS
+testing_loop               NO VERDICT
+tb_blt                     PASS
+tb_compare_swap            PASS

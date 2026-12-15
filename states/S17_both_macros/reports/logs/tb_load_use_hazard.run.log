@@ -1,0 +1,20 @@
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+    LOAD-USE HAZARD TEST REPORT
+========================================
+
+EXPECTED
+MEM[0] = 25
+x1 = 25
+x2 = 25
+x3 = 50
+
+OBSERVED
+MEM[0] = 25
+x1 = 25
+x2 = 25
+x3 = 50
+
+RESULT : PASS
+../Testbenches/tb_load_use_hazard.v:146: $finish called at 410000 (1ps)

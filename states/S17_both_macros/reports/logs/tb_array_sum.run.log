@@ -1,0 +1,19 @@
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+------------------------------------------
+  Array Sum Test  {10, 20, 30, 40}
+------------------------------------------
+  Expected  : 100
+  Got       : 100
+  Result    : PASS
+------------------------------------------
+  PERFORMANCE
+  Clock            : 100 MHz
+  Instructions     : 15
+  Pipeline stages  : 5
+  CPU cycles       : 19  (instr + drain)
+  CPU exec time    : 190 ns
+  CPI              : 1.27
+  Sim window used  : 500 ns  (fetch -> $finish)
+  Total sim time   : 680 ns
+------------------------------------------
+../Testbenches/tb_array_sum.v:148: $finish called at 680000 (1ps)
