@@ -1,0 +1,97 @@
+{
+  "DESIGN_NAME": "riscv",
+  "VERILOG_FILES": [
+    "dir::../../Design Sources/alu_riscv.v",
+    "dir::../../Design Sources/control_unit.v",
+    "dir::../../Design Sources/decode_stage.v",
+    "dir::../../Design Sources/ex_mem_register.v",
+    "dir::../../Design Sources/execute_stage.v",
+    "dir::../../Design Sources/forwarding_unit.v",
+    "dir::../../Design Sources/hazard_detection_unit.v",
+    "dir::../../Design Sources/id_ex_register.v",
+    "dir::../../Design Sources/if_id_register.v",
+    "dir::../../Design Sources/mem_wb_register.v",
+    "dir::../../Design Sources/shift_add_mul.v",
+    "dir::../S17_both_macros/rtl_copy/fetch_stage.v",
+    "dir::../S17_both_macros/rtl_copy/program_counter.v",
+    "dir::../S17_both_macros/rtl_copy/instruction_memory_sram.v",
+    "dir::../S17_both_macros/rtl_copy/memory_stage_sram.v",
+    "dir::../S17_both_macros/rtl_copy/riscv.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 50,
+  "MACROS": {
+    "sky130_sram_1kbyte_1rw1r_32x256_8": {
+      "gds": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/gds/sky130_sram_1kbyte_1rw1r_32x256_8.gds"
+      ],
+      "lef": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef"
+      ],
+      "vh": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/verilog/sky130_sram_1kbyte_1rw1r_32x256_8.v"
+      ],
+      "lib": {
+        "nom_tt_025C_1v80": [
+          "/foss/designs/rv32i_rtl2gds/states/S24_gate4_routing/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+        ]
+      },
+      "instances": {
+        "fetch.m2.macro": {
+          "location": [
+            50,
+            566.54
+          ],
+          "orientation": "N"
+        }
+      }
+    },
+    "sky130_sram_2kbyte_1rw1r_32x512_8": {
+      "gds": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds"
+      ],
+      "lef": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef"
+      ],
+      "vh": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/verilog/sky130_sram_2kbyte_1rw1r_32x512_8.v"
+      ],
+      "lib": {
+        "nom_tt_025C_1v80": [
+          "/foss/designs/rv32i_rtl2gds/states/S24_gate4_routing/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+        ]
+      },
+      "instances": {
+        "mem_stage.bank0": {
+          "location": [
+            50,
+            50
+          ],
+          "orientation": "N"
+        },
+        "mem_stage.bank1": {
+          "location": [
+            783.1,
+            50
+          ],
+          "orientation": "N"
+        }
+      }
+    }
+  },
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [
+    0,
+    0,
+    1520,
+    1020
+  ],
+  "STA_CORNERS": [
+    "nom_tt_025C_1v80"
+  ],
+  "PDN_MACRO_CONNECTIONS": [
+    "fetch.m2.macro VPWR VGND vccd1 vssd1",
+    "mem_stage.bank0 VPWR VGND vccd1 vssd1",
+    "mem_stage.bank1 VPWR VGND vccd1 vssd1"
+  ]
+}
