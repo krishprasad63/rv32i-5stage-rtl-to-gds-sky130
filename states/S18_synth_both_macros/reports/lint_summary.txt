@@ -1,0 +1,8 @@
+    496 %Warning-TIMESCALEMOD
+     26 %Warning-BLKSEQ
+     16 %Warning-UNUSEDSIGNAL
+      6 %Warning-PINMISSING
+      3 %Warning-PINCONNECTEMPTY
+      1 %Warning-WIDTHTRUNC
+      1 %Warning-UNUSEDPARAM
+      1 %Warning-SYNCASYNCNET
