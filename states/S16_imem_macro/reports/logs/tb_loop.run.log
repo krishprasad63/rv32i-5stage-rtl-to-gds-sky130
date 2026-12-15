@@ -1,0 +1,122 @@
+====================================
+ LOOP TEST 
+====================================
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+------------------------------------
+Program Loaded
+------------------------------------
+T=135000 | PC=00000000 | INST=00500093 | x1=00000000 | WB=00000005
+branch_target=00000800 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000800 branch_target=00000800
+------------------------------------
+T=145000 | PC=00000004 | INST=00000013 | x1=00000005 | WB=00000005
+branch_target=00000800 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000800 branch_target=00000800
+------------------------------------
+T=155000 | PC=00000008 | INST=00000013 | x1=00000005 | WB=00000005
+branch_target=00000800 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000800 branch_target=00000800
+------------------------------------
+T=165000 | PC=0000000c | INST=00000013 | x1=00000005 | WB=00000005
+branch_target=00000004 branch_bneq=0
+ex_pc=00000004 ex_branch_imm=00000000 branch_target=00000004
+------------------------------------
+T=175000 | PC=00000010 | INST=00000013 | x1=00000005 | WB=00000005
+branch_target=00000008 branch_bneq=0
+ex_pc=00000008 ex_branch_imm=00000000 branch_target=00000008
+------------------------------------
+T=185000 | PC=00000014 | INST=fff08093 | x1=00000005 | WB=00000000
+branch_target=0000000c branch_bneq=0
+ex_pc=0000000c ex_branch_imm=00000000 branch_target=0000000c
+------------------------------------
+T=195000 | PC=00000018 | INST=fe009ee3 | x1=00000005 | WB=00000000
+branch_target=00000010 branch_bneq=0
+ex_pc=00000010 ex_branch_imm=00000000 branch_target=00000010
+------------------------------------
+T=205000 | PC=0000001c | INST=00000013 | x1=00000005 | WB=00000000
+branch_target=fffffff4 branch_bneq=0
+ex_pc=00000014 ex_branch_imm=ffffffe0 branch_target=fffffff4
+------------------------------------
+T=215000 | PC=00000020 | INST=00000013 | x1=00000005 | WB=00000000
+branch_target=00000014 branch_bneq=1
+ex_pc=00000018 ex_branch_imm=fffffffc branch_target=00000014
+------------------------------------
+T=225000 | PC=00000014 | INST=fff08093 | x1=00000005 | WB=00000004
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=235000 | PC=00000018 | INST=fe009ee3 | x1=00000004 | WB=00000001
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=245000 | PC=0000001c | INST=00000013 | x1=00000004 | WB=00000000
+branch_target=fffffff4 branch_bneq=0
+ex_pc=00000014 ex_branch_imm=ffffffe0 branch_target=fffffff4
+------------------------------------
+T=255000 | PC=00000020 | INST=00000013 | x1=00000004 | WB=00000000
+branch_target=00000014 branch_bneq=1
+ex_pc=00000018 ex_branch_imm=fffffffc branch_target=00000014
+------------------------------------
+T=265000 | PC=00000014 | INST=fff08093 | x1=00000004 | WB=00000003
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=275000 | PC=00000018 | INST=fe009ee3 | x1=00000003 | WB=00000001
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=285000 | PC=0000001c | INST=00000013 | x1=00000003 | WB=00000000
+branch_target=fffffff4 branch_bneq=0
+ex_pc=00000014 ex_branch_imm=ffffffe0 branch_target=fffffff4
+------------------------------------
+T=295000 | PC=00000020 | INST=00000013 | x1=00000003 | WB=00000000
+branch_target=00000014 branch_bneq=1
+ex_pc=00000018 ex_branch_imm=fffffffc branch_target=00000014
+------------------------------------
+T=305000 | PC=00000014 | INST=fff08093 | x1=00000003 | WB=00000002
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=315000 | PC=00000018 | INST=fe009ee3 | x1=00000002 | WB=00000001
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=325000 | PC=0000001c | INST=00000013 | x1=00000002 | WB=00000000
+branch_target=fffffff4 branch_bneq=0
+ex_pc=00000014 ex_branch_imm=ffffffe0 branch_target=fffffff4
+------------------------------------
+T=335000 | PC=00000020 | INST=00000013 | x1=00000002 | WB=00000000
+branch_target=00000014 branch_bneq=1
+ex_pc=00000018 ex_branch_imm=fffffffc branch_target=00000014
+------------------------------------
+T=345000 | PC=00000014 | INST=fff08093 | x1=00000002 | WB=00000001
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=355000 | PC=00000018 | INST=fe009ee3 | x1=00000001 | WB=00000001
+branch_target=00000000 branch_bneq=0
+ex_pc=00000000 ex_branch_imm=00000000 branch_target=00000000
+------------------------------------
+T=365000 | PC=0000001c | INST=00000013 | x1=00000001 | WB=00000000
+branch_target=fffffff4 branch_bneq=0
+ex_pc=00000014 ex_branch_imm=ffffffe0 branch_target=fffffff4
+------------------------------------
+T=375000 | PC=00000020 | INST=00000013 | x1=00000001 | WB=00000000
+branch_target=00000014 branch_bneq=0
+ex_pc=00000018 ex_branch_imm=fffffffc branch_target=00000014
+------------------------------------
+T=385000 | PC=00000024 | INST=00000013 | x1=00000001 | WB=00000000
+branch_target=0000001c branch_bneq=0
+ex_pc=0000001c ex_branch_imm=00000000 branch_target=0000001c
+------------------------------------
+T=395000 | PC=00000028 | INST=00000013 | x1=00000000 | WB=00000000
+branch_target=00000020 branch_bneq=0
+ex_pc=00000020 ex_branch_imm=00000000 branch_target=00000020
+------------------------------------
+------------------------------------
+FINAL RESULTS
+------------------------------------
+x1 = 0 (00000000)
+PASS : LOOP WORKING
+../Testbenches/tb_loop.v:173: $finish called at 405000 (1ps)
+T=405000 | PC=0000002c | INST=xxxxxxxx | x1=00000000 | WB=00000000

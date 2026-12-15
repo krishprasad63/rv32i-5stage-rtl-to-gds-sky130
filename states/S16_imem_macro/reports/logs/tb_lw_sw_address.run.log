@@ -1,0 +1,16 @@
+==========================
+ LW / SW ADDRESS TEST 
+==========================
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+------------------------------------
+Program Loaded
+------------------------------------
+------------------------------------
+FINAL RESULTS
+------------------------------------
+x1      = 55
+x2      = 55
+MEM[0]  = x
+MEM[1]  = 55
+PASS : ADDRESSING WORKING
+../Testbenches/tb_lw_sw_address.v:161: $finish called at 1170000 (1ps)

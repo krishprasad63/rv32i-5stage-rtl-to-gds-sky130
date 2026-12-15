@@ -1,0 +1,16 @@
+                  35 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+        SIMPLE LOOP TEST
+========================================
+x1 = 5
+x2 = 5
+x3 = 123
+
+EXPECTED
+x1 = 5
+x2 = 5
+x3 = 123
+
+RESULT : PASS
+/foss/designs/rv32i_rtl2gds/states/S16_imem_macro/tests_copy/tb_loop_blt.v:126: $finish called at 545000 (1ps)

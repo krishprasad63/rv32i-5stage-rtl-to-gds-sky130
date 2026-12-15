@@ -1,0 +1,20 @@
+                  35 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+       COMPARE LOOP TEST REPORT
+========================================
+
+Registers
+x2  = 10  | x3  = 20  | x5 = 123
+x10 = 4   | x20 = 5   | x21 = 4
+
+Memory
+MEM[0] = 10 | MEM[1] = 20
+
+EXPECTED
+x10 = 4    |  MEM[0] = 10
+x5  = 123  |  MEM[1] = 20
+
+RESULT : PASS
+========================================
+/foss/designs/rv32i_rtl2gds/states/S16_imem_macro/tests_copy/tb_compare_loop.v:149: $finish called at 845000 (1ps)

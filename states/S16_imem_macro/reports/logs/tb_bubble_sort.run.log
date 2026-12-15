@@ -1,0 +1,19 @@
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+      BUBBLE SORT TEST REPORT
+========================================
+
+INPUT    : {40, 10, 30, 20, 50}
+EXPECTED : {10, 20, 30, 40, 50}
+
+OBSERVED:
+  MEM[0] = 10
+  MEM[1] = 20
+  MEM[2] = 30
+  MEM[3] = 40
+  MEM[4] = 50
+
+RESULT : PASS
+========================================
+../Testbenches/tb_bubble_sort.v:194: $finish called at 8715000 (1ps)

@@ -1,0 +1,22 @@
+----------------------------------------------------
+Starting Testbench: Initializing and Resetting CPU
+----------------------------------------------------
+Reset released. Starting to load program into memory.
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+Program loaded. Enabling fetch and register writes.
+----------------------------------------------------
+Time(ns)	PC		Instruction	WB_Data		WB_Reg	WB_Enable
+----------------------------------------------------
+55000	00000000	00500093	00000000		x0	0
+65000	00000004	00a00113	00000000		xx	x
+75000	00000008	xxxxxxxx	00000005		x1	1
+85000	0000000c	xxxxxxxx	00000005		x1	1
+95000	00000010	xxxxxxxx	00000005		x1	1
+105000	00000014	002081b3	0000000a		x2	1
+115000	00000018	xxxxxxxx	00000000		xx	x
+125000	0000001c	xxxxxxxx	00000000		xx	x
+135000	00000020	xxxxxxxx	00000000		xx	x
+145000	00000024	xxxxxxxx	0000000f		x3	1
+----------------------------------------------------
+Simulation finished.
+../Testbenches/tb_riscv.v:104: $finish called at 150000 (1ps)

@@ -1,0 +1,20 @@
+                  25 WARNING: Writing and reading addr0=00000000 and addr1=00000000 simultaneously!
+
+========================================
+   FORWARDING CHAIN TEST REPORT
+========================================
+
+EXPECTED
+x20 = 5
+x21 = 4
+x22 = 4
+x23 = 5
+
+OBSERVED
+x20 = 5
+x21 = 4
+x22 = 4
+x23 = 5
+
+RESULT : PASS
+../Testbenches/tb_forwarding_chain.v:170: $finish called at 255000 (1ps)
