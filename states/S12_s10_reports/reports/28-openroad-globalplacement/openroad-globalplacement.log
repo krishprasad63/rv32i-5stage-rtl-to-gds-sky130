@@ -1,0 +1,771 @@
++ define_corners nom_tt_025C_1v80
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading OpenROAD database at '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/25-openroad-ioplacement/riscv.odb'…
++ read_db /foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/25-openroad-ioplacement/riscv.odb
+[WARNING ORD-2056] The following 2 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
++ read_current_sdc 
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
++ read_sdc /usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 10.0
+[INFO] Setting input delay to: 10.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Mon Dec 14 12:40:01 2026
+###############################################################################
+current_design riscv
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name clk -period 50.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty 0.2500 clk
+set_propagated_clock [get_clocks {clk}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {fetch_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {reg_write_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {reset}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[0]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[10]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[11]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[12]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[13]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[14]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[15]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[16]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[17]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[18]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[19]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[1]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[20]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[21]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[22]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[23]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[24]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[25]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[26]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[27]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[28]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[29]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[2]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[30]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[31]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[3]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[4]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[5]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[6]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[7]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[8]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[9]}]
+###############################################################################
+# Environment
+###############################################################################
+set_load -pin_load 0.0334 [get_ports {write_back_data[31]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[30]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[29]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[28]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[27]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[26]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[25]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[24]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[23]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[22]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[21]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[20]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[19]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[18]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[17]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[16]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[15]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[14]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[13]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[12]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[11]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[10]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[9]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[8]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[7]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[6]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[5]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[4]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[3]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[2]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[1]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__clkinv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {fetch_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {reg_write_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {reset}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[0]}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 0.7500 [current_design]
+set_max_capacitance 0.2000 [current_design]
+set_max_fanout 10.0000 [current_design]
+%OL_END_REPORT
++ set_routing_layers -signal met1-met5 -clock met1-met5
++ global_placement -density 0.618616 -routability_driven -pad_right 0 -pad_left 0 -init_wirelength_coef 0.25
+[INFO GPL-0001] ---- Initialize GPL Main Data Structures
+[INFO GPL-0002] DBU: 1000
+[INFO GPL-0003] SiteSize: (  0.460  2.720 ) um
+[INFO GPL-0004] CoreBBox: (  5.520 10.880 ) ( 2042.400 2045.440 ) um
+[INFO GPL-0016] Core area:                  4144154.573 um^2
+[INFO GPL-0036] Movable instances area:     2075091.427 um^2
+[INFO GPL-0037] Total instances area:       2154840.413 um^2
+[INFO GPL-0035] Pin density area adjust:     96367.360 um^2
+[INFO GPL-0032] ---- Initialize Region: Top-level
+[INFO GPL-0006] Number of instances:            190709
+[INFO GPL-0007] Movable instances:              129963
+[INFO GPL-0008] Fixed instances:                 60746
+[INFO GPL-0009] Dummy instances:                     0
+[INFO GPL-0010] Number of nets:                 130064
+[INFO GPL-0011] Number of pins:                 550310
+[INFO GPL-0012] Die BBox:       (  0.000  0.000 ) ( 2048.240 2058.960 ) um
+[INFO GPL-0013] Placement BBox: (  5.520 10.880 ) ( 2042.400 2045.440 ) um
+[INFO GPL-0014] Region name: top-level.
+[INFO GPL-0015] Region area:                4144154.573 um^2
+[INFO GPL-0017] Fixed instances area:        79748.986 um^2
+[INFO GPL-0018] Movable instances area:     2171458.787 um^2
+[INFO GPL-0019] Utilization:                    53.426 %
+[INFO GPL-0020] Standard cells area:        2171458.787 um^2
+[INFO GPL-0021] Large instances area:            0.000 um^2
+[INFO GPL-0005] ---- Execute Conjugate Gradient Initial Placement.
+[INFO GPL-0051] Source of initial instance position counters:
+	Odb location = 129963	Core center = 0	Region center = 0
+[InitialPlace]  Iter: 1 conjugate gradient residual: 0.00571351 HPWL: 17664712174
+[InitialPlace]  Iter: 2 conjugate gradient residual: 0.00096281 HPWL: 3861071437
+[InitialPlace]  Iter: 3 conjugate gradient residual: 0.00090333 HPWL: 1861430334
+[InitialPlace]  Iter: 4 conjugate gradient residual: 0.00102054 HPWL: 1777116444
+[InitialPlace]  Iter: 5 conjugate gradient residual: 0.00110215 HPWL: 1762042524
+[InitialPlace]  Iter: 6 conjugate gradient residual: 0.00050243 HPWL: 1749924326
+[InitialPlace]  Iter: 7 conjugate gradient residual: 0.00112278 HPWL: 1742025304
+[InitialPlace]  Iter: 8 conjugate gradient residual: 0.00022253 HPWL: 1734351806
+[InitialPlace]  Iter: 9 conjugate gradient residual: 0.00023655 HPWL: 1720781555
+[InitialPlace]  Iter: 10 conjugate gradient residual: 0.00019360 HPWL: 1711805126
+[InitialPlace]  Iter: 11 conjugate gradient residual: 0.00023414 HPWL: 1711560841
+[InitialPlace]  Iter: 12 conjugate gradient residual: 0.00023209 HPWL: 1710184203
+[InitialPlace]  Iter: 13 conjugate gradient residual: 0.00017538 HPWL: 1710025389
+[InitialPlace]  Iter: 14 conjugate gradient residual: 0.00024425 HPWL: 1708599599
+[InitialPlace]  Iter: 15 conjugate gradient residual: 0.00016170 HPWL: 1708549621
+[InitialPlace]  Iter: 16 conjugate gradient residual: 0.00026027 HPWL: 1707152076
+[InitialPlace]  Iter: 17 conjugate gradient residual: 0.00024958 HPWL: 1706917143
+[InitialPlace]  Iter: 18 conjugate gradient residual: 0.00026728 HPWL: 1705680543
+[InitialPlace]  Iter: 19 conjugate gradient residual: 0.00018110 HPWL: 1705547072
+[InitialPlace]  Iter: 20 conjugate gradient residual: 0.00026311 HPWL: 1704188278
+[INFO GPL-0033] ---- Initialize Nesterov Region: Top-level
+[INFO GPL-0023] Placement target density:       0.6186
+[INFO GPL-0024] Movable insts average area:     16.708 um^2
+[INFO GPL-0025] Ideal bin area:                 27.009 um^2
+[INFO GPL-0026] Ideal bin count:                153435
+[INFO GPL-0027] Total bin area:             4144154.573 um^2
+[INFO GPL-0028] Bin count (X, Y):         256 ,    256
+[INFO GPL-0029] Bin size (W * H):       7.957 *  7.947 um
+[INFO GPL-0030] Number of bins:                  65536
+[INFO GPL-0084] ---- Execute Nesterov Global Placement.
+[INFO GPL-0031] HPWL: Half-Perimeter Wirelength
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+        0 |   0.9974 |  3.396404e+05 |   +0.00% |  2.19e-17 |      
+       10 |   0.9924 |  5.386162e+05 |  +58.58% |  3.49e-17 |      
+       20 |   0.9901 |  5.902475e+05 |   +9.59% |  5.65e-17 |      
+       30 |   0.9894 |  5.981219e+05 |   +1.33% |  9.19e-17 |      
+       40 |   0.9893 |  5.919080e+05 |   -1.04% |  1.50e-16 |      
+       50 |   0.9894 |  5.922269e+05 |   +0.05% |  2.44e-16 |      
+       60 |   0.9894 |  5.937418e+05 |   +0.26% |  3.97e-16 |      
+       70 |   0.9893 |  5.934845e+05 |   -0.04% |  6.47e-16 |      
+       80 |   0.9893 |  5.948781e+05 |   +0.23% |  1.05e-15 |      
+       90 |   0.9893 |  5.972129e+05 |   +0.39% |  1.71e-15 |      
+      100 |   0.9891 |  5.989758e+05 |   +0.30% |  2.79e-15 |      
+      110 |   0.9891 |  6.012111e+05 |   +0.37% |  4.55e-15 |      
+      120 |   0.9891 |  6.043118e+05 |   +0.52% |  7.41e-15 |      
+      130 |   0.9892 |  6.084191e+05 |   +0.68% |  1.21e-14 |      
+      140 |   0.9891 |  6.151226e+05 |   +1.10% |  1.96e-14 |      
+      150 |   0.9890 |  6.265425e+05 |   +1.86% |  3.19e-14 |      
+      160 |   0.9891 |  6.476833e+05 |   +3.37% |  5.19e-14 |      
+      170 |   0.9890 |  6.954907e+05 |   +7.38% |  8.41e-14 |      
+      180 |   0.9887 |  7.985737e+05 |  +14.82% |  1.36e-13 |      
+      190 |   0.9881 |  9.341615e+05 |  +16.98% |  2.18e-13 |      
+      200 |   0.9875 |  1.063543e+06 |  +13.85% |  3.50e-13 |      
+      210 |   0.9868 |  1.234526e+06 |  +16.08% |  5.59e-13 |      
+      220 |   0.9855 |  1.464777e+06 |  +18.65% |  8.89e-13 |      
+      230 |   0.9835 |  1.738008e+06 |  +18.65% |  1.41e-12 |      
+      240 |   0.9808 |  2.073125e+06 |  +19.28% |  2.21e-12 |      
+      250 |   0.9759 |  2.485087e+06 |  +19.87% |  3.44e-12 |      
+      260 |   0.9694 |  2.958715e+06 |  +19.06% |  5.33e-12 |      
+      270 |   0.9607 |  3.502790e+06 |  +18.39% |  8.18e-12 |      
+      280 |   0.9490 |  4.127014e+06 |  +17.82% |  1.25e-11 |      
+      290 |   0.9339 |  4.838196e+06 |  +17.23% |  1.88e-11 |      
+      300 |   0.9160 |  5.599855e+06 |  +15.74% |  2.82e-11 |      
+      310 |   0.8934 |  6.366704e+06 |  +13.69% |  4.22e-11 |      
+      320 |   0.8669 |  7.146321e+06 |  +12.25% |  6.32e-11 |      
+      330 |   0.8359 |  7.962028e+06 |  +11.41% |  9.41e-11 |      
+      340 |   0.7976 |  8.807473e+06 |  +10.62% |  1.40e-10 |      
+      350 |   0.7510 |  9.693831e+06 |  +10.06% |  2.06e-10 |      
+      360 |   0.6974 |  1.043045e+07 |   +7.60% |  3.10e-10 |      
+      370 |   0.6391 |  1.151569e+07 |  +10.40% |  4.51e-10 |      
+[INFO GPL-0038] Routability snapshot saved at iter = 379
+      378 |   0.5963 |  1.236957e+07 |          |           |      
+      380 |   0.5868 |  1.255698e+07 |   +9.04% |  6.53e-10 |      
+      390 |   0.5461 |  1.360054e+07 |   +8.31% |  9.51e-10 |      
+      400 |   0.5123 |  1.449280e+07 |   +6.56% |  1.40e-09 |      
+      410 |   0.4731 |  1.502901e+07 |   +3.70% |  2.14e-09 |      
+      420 |   0.4329 |  1.553993e+07 |   +3.40% |  3.30e-09 |      
+      430 |   0.3951 |  1.589925e+07 |   +2.31% |  5.17e-09 |      
+      440 |   0.3600 |  1.612009e+07 |   +1.39% |  8.19e-09 |      
+      450 |   0.3255 |  1.622443e+07 |   +0.65% |  1.24e-08 |      
+[INFO GPL-0040] Routability iteration: 1
+[WARNING GRT-0281] Net clk has a large fanout of 42282 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[0\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[10\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[11\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[12\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[13\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[14\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[15\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[16\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[17\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[18\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[19\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[1\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[20\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[21\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[22\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[23\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[24\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[25\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[26\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[27\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[28\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[29\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[2\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[30\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[31\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[3\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[4\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[5\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[6\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[7\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[8\] has a large fanout of 1025 terminals.
+[WARNING GRT-0281] Net ex_mem_reg.out_store_data\[9\] has a large fanout of 1025 terminals.
+[INFO GPL-0088] Tiles the placer can act on: 45766 of 88208 (51.88%)
+[INFO GPL-0041] Total routing overflow: 34248.3795
+[INFO GPL-0042] Number of overflowed tiles: 29522 (64.51%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 6.0886
+[INFO GPL-0044] Average top 1.0% routing congestion: 5.6878
+[INFO GPL-0045] Average top 2.0% routing congestion: 5.2866
+[INFO GPL-0046] Average top 5.0% routing congestion: 4.7158
+[INFO GPL-0047] Routability iteration weighted routing congestion: 5.8882
+[INFO GPL-0048] Routing congestion (5.8882) lower than previous minimum (1e+30). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 5.05% of what this iteration asked for; 25.00% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108043.367 um^2 (+4.98%)
+[INFO GPL-0052] Placement target density:       0.6186
+[INFO GPL-0076] Removing fillers, count: Before: 19540, After: 13382 (-31.51%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 342847.417, After: 234788.368 (-31.52%)
+[INFO GPL-0078] Removed fillers count: 6158, area removed: 108042.652 um^2. Remaining area to be compensated by modifying density: 0.714 um^2
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2514306.204 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:          234788.368 um^2 (-31.52%)
+[INFO GPL-0061] Total non-inflated area:    2514290.520 um^2 (-0.00%)
+[INFO GPL-0062] Total inflated area:        2622333.886 um^2 (-0.00%)
+[INFO GPL-0063] New Target Density:             0.6186
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      460 |   0.6089 |  1.235103e+07 |   +0.00% |  6.29e-10 |      
+      470 |   0.5548 |  1.436596e+07 |  +16.31% |  7.85e-10 |      
+      480 |   0.5384 |  1.521130e+07 |   +5.88% |  1.07e-09 |      
+      490 |   0.5062 |  1.531660e+07 |   +0.69% |  1.55e-09 |      
+      500 |   0.4657 |  1.573826e+07 |   +2.75% |  2.22e-09 |      
+      510 |   0.4373 |  1.640299e+07 |   +4.22% |  3.08e-09 |      
+      520 |   0.4104 |  1.664927e+07 |   +1.50% |  4.42e-09 |      
+      530 |   0.3755 |  1.670756e+07 |   +0.35% |  6.49e-09 |      
+      540 |   0.3428 |  1.692523e+07 |   +1.30% |  9.38e-09 |      
+      550 |   0.3152 |  1.701629e+07 |   +0.54% |  1.37e-08 |      
+[INFO GPL-0040] Routability iteration: 2
+[INFO GPL-0088] Tiles the placer can act on: 47111 of 88208 (53.41%)
+[INFO GPL-0041] Total routing overflow: 31454.4552
+[INFO GPL-0042] Number of overflowed tiles: 29461 (62.54%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 5.4708
+[INFO GPL-0044] Average top 1.0% routing congestion: 5.1303
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.7925
+[INFO GPL-0046] Average top 5.0% routing congestion: 4.3242
+[INFO GPL-0047] Routability iteration weighted routing congestion: 5.3006
+[INFO GPL-0048] Routing congestion (5.3006) lower than previous minimum (5.888). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 5.41% of what this iteration asked for; 20.02% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108157.117 um^2 (+4.74%)
+[INFO GPL-0052] Placement target density:       0.6186
+[INFO GPL-0076] Removing fillers, count: Before: 13382, After: 7218 (-46.06%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 234788.368, After: 126640.445 (-46.06%)
+[INFO GPL-0078] Removed fillers count: 6164, area removed: 108147.922 um^2. Remaining area to be compensated by modifying density: 9.195 um^2
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2514306.204 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:          126640.445 um^2 (-46.06%)
+[INFO GPL-0061] Total non-inflated area:    2514299.716 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        2622456.833 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.6186
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      560 |   0.5896 |  1.364247e+07 |   +0.00% |  6.62e-10 |      
+      570 |   0.5559 |  1.605039e+07 |  +17.65% |  7.58e-10 |      
+      580 |   0.5395 |  1.654408e+07 |   +3.08% |  1.06e-09 |      
+      590 |   0.5004 |  1.625516e+07 |   -1.75% |  1.56e-09 |      
+      600 |   0.4628 |  1.691393e+07 |   +4.05% |  2.19e-09 |      
+      610 |   0.4414 |  1.769395e+07 |   +4.61% |  3.00e-09 |      
+      620 |   0.4116 |  1.763088e+07 |   -0.36% |  4.39e-09 |      
+      630 |   0.3750 |  1.768255e+07 |   +0.29% |  6.43e-09 |      
+      640 |   0.3465 |  1.794556e+07 |   +1.49% |  9.24e-09 |      
+      650 |   0.3163 |  1.792606e+07 |   -0.11% |  1.36e-08 |      
+[INFO GPL-0040] Routability iteration: 3
+[INFO GPL-0088] Tiles the placer can act on: 49128 of 88208 (55.70%)
+[INFO GPL-0041] Total routing overflow: 31753.7280
+[INFO GPL-0042] Number of overflowed tiles: 31175 (63.46%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 5.2421
+[INFO GPL-0044] Average top 1.0% routing congestion: 4.9007
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.5805
+[INFO GPL-0046] Average top 5.0% routing congestion: 4.1473
+[INFO GPL-0047] Routability iteration weighted routing congestion: 5.0714
+[INFO GPL-0048] Routing congestion (5.0714) lower than previous minimum (5.301). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 5.12% of what this iteration asked for; 15.04% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108222.977 um^2 (+4.53%)
+[INFO GPL-0052] Placement target density:       0.6186
+[INFO GPL-0076] Removing fillers, count: Before: 7218, After: 1050 (-85.45%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 126640.445, After: 18422.342 (-85.45%)
+[INFO GPL-0078] Removed fillers count: 6168, area removed: 108218.103 um^2. Remaining area to be compensated by modifying density: 4.870 um^2
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2514306.204 um^2 (+0.00%)
+[INFO GPL-0060] Total filler area:           18422.342 um^2 (-85.45%)
+[INFO GPL-0061] Total non-inflated area:    2514304.586 um^2 (+0.00%)
+[INFO GPL-0062] Total inflated area:        2622527.559 um^2 (+0.00%)
+[INFO GPL-0063] New Target Density:             0.6186
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      660 |   0.5915 |  1.423484e+07 |   +0.00% |  6.44e-10 |      
+      670 |   0.5587 |  1.769931e+07 |  +24.34% |  6.52e-10 |      
+      680 |   0.5524 |  1.771537e+07 |   +0.09% |  9.38e-10 |      
+      690 |   0.5128 |  1.718844e+07 |   -2.97% |  1.38e-09 |      
+      700 |   0.4716 |  1.771810e+07 |   +3.08% |  1.96e-09 |      
+      710 |   0.4518 |  1.888095e+07 |   +6.56% |  2.58e-09 |      
+      720 |   0.4225 |  1.868038e+07 |   -1.06% |  3.78e-09 |      
+      730 |   0.3861 |  1.860606e+07 |   -0.40% |  5.54e-09 |      
+      740 |   0.3596 |  1.898871e+07 |   +2.06% |  7.88e-09 |      
+      750 |   0.3302 |  1.888209e+07 |   -0.56% |  1.16e-08 |      
+      760 |   0.3015 |  1.893621e+07 |   +0.29% |  1.70e-08 |      
+[INFO GPL-0040] Routability iteration: 4
+[INFO GPL-0088] Tiles the placer can act on: 51262 of 88208 (58.11%)
+[INFO GPL-0041] Total routing overflow: 32107.5383
+[INFO GPL-0042] Number of overflowed tiles: 33660 (65.66%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 5.0984
+[INFO GPL-0044] Average top 1.0% routing congestion: 4.7606
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.4306
+[INFO GPL-0046] Average top 5.0% routing congestion: 3.9883
+[INFO GPL-0047] Routability iteration weighted routing congestion: 4.9295
+[INFO GPL-0048] Routing congestion (4.9295) lower than previous minimum (5.071). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 4.73% of what this iteration asked for; 10.06% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108177.391 um^2 (+4.33%)
+[INFO GPL-0052] Placement target density:       0.6186
+[INFO GPL-0076] Removing fillers, count: Before: 1050, After: 0 (-100.00%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 18422.342, After: 0.000 (-100.00%)
+[INFO GPL-0078] Removed fillers count: 1050, area removed: 18422.342 um^2. Remaining area to be compensated by modifying density: 89755.050 um^2
+[INFO GPL-0079] New target density: 0.64069873
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2604059.591 um^2 (+3.57%)
+[INFO GPL-0060] Total filler area:               0.000 um^2 (-100.00%)
+[INFO GPL-0061] Total non-inflated area:    2604059.635 um^2 (+3.57%)
+[INFO GPL-0062] Total inflated area:        2712237.027 um^2 (+3.42%)
+[INFO GPL-0063] New Target Density:             0.6407
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      770 |   0.5425 |  1.721116e+07 |   +0.00% |  5.70e-10 |      
+      780 |   0.5736 |  1.861644e+07 |   +8.16% |  7.30e-10 |      
+      790 |   0.5387 |  1.792302e+07 |   -3.72% |  1.08e-09 |      
+      800 |   0.4922 |  1.743830e+07 |   -2.70% |  1.58e-09 |      
+      810 |   0.4580 |  1.894778e+07 |   +8.66% |  2.07e-09 |      
+      820 |   0.4396 |  1.934396e+07 |   +2.09% |  2.90e-09 |      
+      830 |   0.4038 |  1.893765e+07 |   -2.10% |  4.27e-09 |      
+      840 |   0.3721 |  1.928045e+07 |   +1.81% |  6.12e-09 |      
+      850 |   0.3480 |  1.935182e+07 |   +0.37% |  8.88e-09 |      
+      860 |   0.3188 |  1.926099e+07 |   -0.47% |  1.31e-08 |      
+[INFO GPL-0040] Routability iteration: 5
+[INFO GPL-0088] Tiles the placer can act on: 51712 of 88208 (58.63%)
+[INFO GPL-0041] Total routing overflow: 32112.0734
+[INFO GPL-0042] Number of overflowed tiles: 34507 (66.73%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 4.9754
+[INFO GPL-0044] Average top 1.0% routing congestion: 4.6593
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.3495
+[INFO GPL-0046] Average top 5.0% routing congestion: 3.9259
+[INFO GPL-0047] Routability iteration weighted routing congestion: 4.8174
+[INFO GPL-0048] Routing congestion (4.8174) lower than previous minimum (4.929). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 4.38% of what this iteration asked for; 5.08% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108156.914 um^2 (+4.15%)
+[INFO GPL-0052] Placement target density:       0.6407
+[INFO GPL-0076] Removing fillers, count: Before: 0, After: 0 (+0.00%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 0.000, After: 0.000 (+0.00%)
+[INFO GPL-0078] Removed fillers count: 0, area removed: 0.000 um^2. Remaining area to be compensated by modifying density: 108156.914 um^2
+[INFO GPL-0079] New target density: 0.6673095
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2712216.535 um^2 (+4.15%)
+[INFO GPL-0060] Total filler area:               0.000 um^2 (+0.00%)
+[INFO GPL-0061] Total non-inflated area:    2712216.549 um^2 (+4.15%)
+[INFO GPL-0062] Total inflated area:        2820373.463 um^2 (+3.99%)
+[INFO GPL-0063] New Target Density:             0.6673
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      870 |   0.6062 |  1.365832e+07 |   +0.00% |  6.60e-10 |      
+      880 |   0.5489 |  1.936463e+07 |  +41.78% |  5.64e-10 |      
+      890 |   0.5592 |  1.892162e+07 |   -2.29% |  8.22e-10 |      
+      900 |   0.5199 |  1.791707e+07 |   -5.31% |  1.21e-09 |      
+      910 |   0.4750 |  1.819356e+07 |   +1.54% |  1.73e-09 |      
+      920 |   0.4563 |  1.972758e+07 |   +8.43% |  2.20e-09 |      
+      930 |   0.4225 |  1.947984e+07 |   -1.26% |  3.22e-09 |      
+      940 |   0.3905 |  1.924221e+07 |   -1.22% |  4.73e-09 |      
+      950 |   0.3650 |  1.968466e+07 |   +2.30% |  6.69e-09 |      
+      960 |   0.3363 |  1.950277e+07 |   -0.92% |  9.85e-09 |      
+      970 |   0.3054 |  1.953477e+07 |   +0.16% |  1.45e-08 |      
+[INFO GPL-0040] Routability iteration: 6
+[INFO GPL-0088] Tiles the placer can act on: 51857 of 88208 (58.79%)
+[INFO GPL-0041] Total routing overflow: 32599.6455
+[INFO GPL-0042] Number of overflowed tiles: 35649 (68.74%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 4.8324
+[INFO GPL-0044] Average top 1.0% routing congestion: 4.5320
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.2428
+[INFO GPL-0046] Average top 5.0% routing congestion: 3.8392
+[INFO GPL-0047] Routability iteration weighted routing congestion: 4.6822
+[INFO GPL-0048] Routing congestion (4.6822) lower than previous minimum (4.817). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 4.05% of what this iteration asked for; 0.10% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:              108207.672 um^2 (+3.99%)
+[INFO GPL-0052] Placement target density:       0.6673
+[INFO GPL-0076] Removing fillers, count: Before: 0, After: 0 (+0.00%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 0.000, After: 0.000 (+0.00%)
+[INFO GPL-0078] Removed fillers count: 0, area removed: 0.000 um^2. Remaining area to be compensated by modifying density: 108207.673 um^2
+[INFO GPL-0079] New target density: 0.6939328
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2820424.335 um^2 (+3.99%)
+[INFO GPL-0060] Total filler area:               0.000 um^2 (+0.00%)
+[INFO GPL-0061] Total non-inflated area:    2820424.223 um^2 (+3.99%)
+[INFO GPL-0062] Total inflated area:        2928631.896 um^2 (+3.84%)
+[INFO GPL-0063] New Target Density:             0.6939
+[INFO GPL-0087] Routability end iteration: increase inflation and revert back to snapshot.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+      980 |   0.5324 |  1.791276e+07 |   +0.00% |  5.65e-10 |      
+      990 |   0.5728 |  1.999665e+07 |  +11.63% |  6.29e-10 |      
+     1000 |   0.5410 |  1.909529e+07 |   -4.51% |  9.27e-10 |      
+     1010 |   0.4998 |  1.784349e+07 |   -6.56% |  1.37e-09 |      
+     1020 |   0.4584 |  1.958546e+07 |   +9.76% |  1.76e-09 |      
+     1030 |   0.4476 |  2.006749e+07 |   +2.46% |  2.42e-09 |      
+     1040 |   0.4095 |  1.954883e+07 |   -2.58% |  3.56e-09 |      
+     1050 |   0.3783 |  1.978360e+07 |   +1.20% |  5.12e-09 |      
+     1060 |   0.3530 |  1.985471e+07 |   +0.36% |  7.39e-09 |      
+     1070 |   0.3235 |  1.972455e+07 |   -0.66% |  1.09e-08 |      
+[INFO GPL-0040] Routability iteration: 7
+[INFO GPL-0088] Tiles the placer can act on: 52126 of 88208 (59.09%)
+[INFO GPL-0041] Total routing overflow: 33110.3939
+[INFO GPL-0042] Number of overflowed tiles: 36532 (70.08%)
+[INFO GPL-0043] Average top 0.5% routing congestion: 4.7878
+[INFO GPL-0044] Average top 1.0% routing congestion: 4.4635
+[INFO GPL-0045] Average top 2.0% routing congestion: 4.1709
+[INFO GPL-0046] Average top 5.0% routing congestion: 3.7765
+[INFO GPL-0047] Routability iteration weighted routing congestion: 4.6257
+[INFO GPL-0048] Routing congestion (4.6257) lower than previous minimum (4.682). Updating minimum.
+[INFO GPL-0099] Routability inflation trimmed to 0.09% of what this iteration asked for; 0.00% of the 30.00% budget still unspent.
+[INFO GPL-0086] Inflated area:                1960.874 um^2 (+0.07%)
+[INFO GPL-0052] Placement target density:       0.6939
+[INFO GPL-0076] Removing fillers, count: Before: 0, After: 0 (+0.00%)
+[INFO GPL-0077] Filler area (um^2)     : Before: 0.000, After: 0.000 (+0.00%)
+[INFO GPL-0078] Removed fillers count: 0, area removed: 0.000 um^2. Remaining area to be compensated by modifying density: 1960.873 um^2
+[INFO GPL-0079] New target density: 0.6944152
+[INFO GPL-0058] White space area:           4064405.587 um^2 (+0.00%)
+[INFO GPL-0059] Movable instances area:     2822385.172 um^2 (+0.07%)
+[INFO GPL-0060] Total filler area:               0.000 um^2 (+0.00%)
+[INFO GPL-0061] Total non-inflated area:    2822385.096 um^2 (+0.07%)
+[INFO GPL-0062] Total inflated area:        2824345.970 um^2 (+0.07%)
+[INFO GPL-0063] New Target Density:             0.6944
+[INFO GPL-0097] Total routability inflation 29.98% of the movable area spent the 30.00% budget, ending routability.
+[INFO GPL-0055] Reverting inflation values and target density from the iteration with minimum observed routing congestion.
+[INFO GPL-0056] Minimum observed routing congestion: 4.6257
+[INFO GPL-0057] Target density at minimum routing congestion: 0.6939
+[INFO GPL-0080] Restoring 0 previously removed fillers.
+[INFO GPL-0089] Routability finished. Reverting to minimal observed routing congestion, could not reach target.
+Iteration | Overflow |     HPWL (um) |  HPWL(%) |   Penalty | Group
+---------------------------------------------------------------
+     1080 |   0.6430 |  1.219993e+07 |   +0.00% |  6.29e-10 |      
+     1090 |   0.5303 |  2.014499e+07 |  +65.12% |  5.41e-10 |      
+     1100 |   0.5687 |  1.965569e+07 |   -2.43% |  7.35e-10 |      
+     1110 |   0.5275 |  1.859561e+07 |   -5.39% |  1.08e-09 |      
+     1120 |   0.4794 |  1.809212e+07 |   -2.71% |  1.58e-09 |      
+     1130 |   0.4526 |  2.014303e+07 |  +11.34% |  1.93e-09 |      
+     1140 |   0.4291 |  1.992766e+07 |   -1.07% |  2.82e-09 |      
+     1150 |   0.3978 |  1.944342e+07 |   -2.43% |  4.15e-09 |      
+     1160 |   0.3652 |  1.994173e+07 |   +2.56% |  5.87e-09 |      
+     1170 |   0.3405 |  1.975538e+07 |   -0.93% |  8.63e-09 |      
+     1180 |   0.3125 |  1.975639e+07 |   +0.01% |  1.27e-08 |      
+     1190 |   0.2834 |  1.971426e+07 |   -0.21% |  1.86e-08 |      
+     1200 |   0.2556 |  1.967781e+07 |   -0.18% |  2.74e-08 |      
+     1210 |   0.2274 |  1.964219e+07 |   -0.18% |  4.04e-08 |      
+     1220 |   0.1992 |  1.961753e+07 |   -0.13% |  5.96e-08 |      
+     1230 |   0.1739 |  1.960189e+07 |   -0.08% |  8.77e-08 |      
+     1240 |   0.1510 |  1.959696e+07 |   -0.03% |  1.29e-07 |      
+     1250 |   0.1312 |  1.960142e+07 |   +0.02% |  1.90e-07 |      
+     1260 |   0.1145 |  1.961041e+07 |   +0.05% |  2.80e-07 |      
+     1270 |   0.1000 |  1.962161e+07 |   +0.06% |  4.12e-07 |      
+     1271 |   0.0988 |  1.962221e+07 |          |  4.45e-07 |      
+---------------------------------------------------------------
+[INFO GPL-1001] Global placement finished at iteration 1271
+[INFO GPL-1017] Routability mode iteration count: 798
+[INFO GPL-1005] Routability final weighted congestion: 4.5338
+[INFO GPL-1002] Placed Cell Area            2822385.0960
+[INFO GPL-1003] Available Free Area         4064405.5872
+[INFO GPL-1004] Minimum Feasible Density        0.5400 (cell_area / free_area)
+[INFO GPL-1006]   Suggested Target Densities:
+[INFO GPL-1007]     - For 90% usage of free space: 0.7716
+[INFO GPL-1008]     - For 80% usage of free space: 0.8680
+[INFO GPL-1011] Original area (um^2): 2171458.79
+[INFO GPL-1012] Total routability artificial inflation: 648965.44 (+29.89%)
+[INFO GPL-1014] Final placement area: 2822385.10 (+29.98%)
+[INFO GPL-1018] Final HPWL (um): 19624213.79
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                        Count         Area
+  Fill cell                               1496      5615.39
+  Tap cell                               59250     74133.60
+  Buffer                                 13884     52281.39
+  Inverter                                1390      5217.50
+  Sequential cell                        42281   1263037.60
+  Multi-Input combinational cell         72408    754554.93
+  Total                                 190709   2154840.41
+Writing OpenROAD database to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.odb'…
+Writing netlist to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.nl.v'…
+Writing powered netlist to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.pnl.v'…
+Writing layout to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.def'…
+Writing timing constraints to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.sdc'…

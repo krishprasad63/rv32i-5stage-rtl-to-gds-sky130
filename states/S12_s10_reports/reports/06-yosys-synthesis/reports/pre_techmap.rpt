@@ -1,0 +1,45 @@
+169. Printing statistics.
+
+=== riscv ===
+
+        +----------Local Count, excluding submodules.
+        | 
+   179598 wires
+   220397 wire bits
+     2134 public wires
+    42708 public wire bits
+        9 ports
+      133 port bits
+   219956 cells
+     1495   $_ANDNOT_
+    43472   $_AND_
+     1034   $_DFFE_PP0P_
+    40970   $_DFFE_PP_
+      266   $_DFF_PP0_
+        1   $_DFF_PP1_
+       10   $_DFF_P_
+    36441   $_MUX_
+    80430   $_NAND_
+     1427   $_NOR_
+      166   $_NOT_
+     4303   $_ORNOT_
+     8857   $_OR_
+      624   $_XNOR_
+      460   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_DFFE_PP0P_ is unknown!
+   Area for cell type $_DFFE_PP_ is unknown!
+   Area for cell type $_DFF_PP0_ is unknown!
+   Area for cell type $_DFF_PP1_ is unknown!
+   Area for cell type $_DFF_P_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+

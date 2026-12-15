@@ -1,0 +1,840 @@
++ define_corners max_tt_025C_1v80 min_ss_100C_1v60 nom_tt_025C_1v80 max_ff_n40C_1v95 nom_ff_n40C_1v95 max_ss_100C_1v60 min_tt_025C_1v80 nom_ss_100C_1v60 min_ff_n40C_1v95
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner max_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner min_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 18, library sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner nom_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner max_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz line 18, library sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner nom_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz line 18, library sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'max_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner max_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib.gz line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_tt_025C_1v80_3v30.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_tt_025C_1v80_3v30_3v30.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 18, library sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_tt_tt_025C_1v80_3v30.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_tt_025C_1v80' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner min_tt_025C_1v80 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib.gz line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ss_100C_1v60_3v00.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ss_100C_1v60_3v00_3v00.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz line 18, library sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ss_ss_100C_1v60_3v00.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner nom_ss_100C_1v60 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib.gz line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vccd_lvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz line 18, library sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssd_lvc_clamped_pad_ff_n40C_1v95_5v50.lib.gz line 43, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vddio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 18, library sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__vssio_hvc_clamped_pad_ff_n40C_1v95_5v50_5v50.lib.gz line 42, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz line 18, library sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50 already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__gpiov2_pad_ff_ff_n40C_1v95_5v50.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 18, library slices_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/slices_stubs.lib.gz line 33, default_fanout_load is 0.0.
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz'…
++ read_liberty -corner min_ff_n40C_1v95 /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz
+[WARNING STA-1140] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 18, library sky130_ef_io__analog_stubs already exists.
+[WARNING STA-1171] /foss/pdks/sky130A/libs.ref/sky130_fd_io/lib/sky130_ef_io__analog_stubs.lib.gz line 43, default_fanout_load is 0.0.
+Reading OpenROAD database at '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.odb'…
++ read_db /foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/28-openroad-globalplacement/riscv.odb
+[WARNING ORD-2056] The following 18 liberty cell(s) do not have LEF masters and will be marked as dont-use:
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
+  sky130_ef_io__analog_minesd_pad
+  sky130_ef_io__analog_minesd_pad_short
++ read_current_sdc 
+Reading design constraints file at '/usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc'…
++ read_sdc /usr/local/lib/python3.12/dist-packages/librelane/scripts/base.sdc
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 10.0
+[INFO] Setting input delay to: 10.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+%OL_CREATE_REPORT resolved.sdc
+###############################################################################
+# Created by write_sdc
+# Mon Dec 14 12:43:35 2026
+###############################################################################
+current_design riscv
+###############################################################################
+# Timing Constraints
+###############################################################################
+create_clock -name clk -period 50.0000 [get_ports {clk}]
+set_clock_transition 0.1500 [get_clocks {clk}]
+set_clock_uncertainty 0.2500 clk
+set_propagated_clock [get_clocks {clk}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {base_pc[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {fetch_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_address[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[0]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[10]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[11]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[12]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[13]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[14]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[15]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[16]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[17]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[18]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[19]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[1]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[20]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[21]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[22]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[23]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[24]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[25]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[26]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[27]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[28]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[29]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[2]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[30]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[31]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[3]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[4]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[5]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[6]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[7]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[8]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_data[9]}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {load_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {reg_write_enable}]
+set_input_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {reset}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[0]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[10]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[11]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[12]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[13]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[14]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[15]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[16]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[17]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[18]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[19]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[1]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[20]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[21]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[22]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[23]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[24]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[25]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[26]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[27]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[28]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[29]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[2]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[30]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[31]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[3]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[4]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[5]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[6]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[7]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[8]}]
+set_output_delay 10.0000 -clock [get_clocks {clk}] -add_delay [get_ports {write_back_data[9]}]
+###############################################################################
+# Environment
+###############################################################################
+set_load -pin_load 0.0334 [get_ports {write_back_data[31]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[30]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[29]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[28]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[27]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[26]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[25]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[24]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[23]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[22]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[21]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[20]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[19]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[18]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[17]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[16]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[15]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[14]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[13]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[12]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[11]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[10]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[9]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[8]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[7]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[6]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[5]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[4]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[3]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[2]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[1]}]
+set_load -pin_load 0.0334 [get_ports {write_back_data[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__clkinv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {clk}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {fetch_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {reg_write_enable}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {reset}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {base_pc[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_address[0]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[31]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[30]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[29]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[28]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[27]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[26]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[25]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[24]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[23]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[22]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[21]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[20]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[19]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[18]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[17]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[16]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[15]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[14]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[13]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[12]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[11]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[10]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[9]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[8]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[7]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[6]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[5]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[4]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[3]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[2]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[1]}]
+set_driving_cell -lib_cell sky130_fd_sc_hd__inv_2 -pin {Y} -input_transition_rise 0.0000 -input_transition_fall 0.0000 [get_ports {load_data[0]}]
+set_timing_derate -early 0.9500
+set_timing_derate -late 1.0500
+###############################################################################
+# Design Rules
+###############################################################################
+set_max_transition 0.7500 [current_design]
+set_max_capacitance 0.2000 [current_design]
+set_max_fanout 10.0000 [current_design]
+%OL_END_REPORT
+[INFO RSZ-0027] Inserted 28 sky130_fd_sc_hd__buf_2 input buffers.
+[INFO RSZ-0028] Inserted 32 sky130_fd_sc_hd__buf_2 output buffers.
++ repair_design -verbose -max_wire_length 0.0 -slew_margin 20.0 -cap_margin 20.0
+Iteration |   Area    | Resized | Buffers | Nets repaired | Remaining
+---------------------------------------------------------------------
+        0 |     +0.0% |       0 |       0 |             0 |    130124
+     1000 |     +0.0% |       1 |      34 |            31 |    129124
+     2000 |     +0.0% |       4 |      80 |            68 |    128124
+     3000 |     +0.1% |      23 |     191 |           159 |    127124
+     4000 |     +0.1% |      50 |     332 |           253 |    126124
+     5000 |     +0.2% |     131 |     524 |           401 |    125124
+     6000 |     +2.6% |    2225 |    4400 |          1018 |    124124
+     7000 |     +3.4% |    2948 |    5714 |          1420 |    123124
+     8000 |     +5.8% |    5081 |    9571 |          1966 |    122124
+     9000 |     +5.8% |    5113 |    9607 |          2009 |    121124
+    10000 |     +5.9% |    5209 |    9722 |          2118 |    120124
+    11000 |     +5.9% |    5250 |    9793 |          2183 |    119124
+    12000 |     +6.2% |    5536 |   10307 |          2407 |    118124
+    13000 |     +6.2% |    5554 |   10334 |          2439 |    117124
+    14000 |     +6.3% |    5639 |   10458 |          2547 |    116124
+    15000 |     +6.3% |    5726 |   10609 |          2682 |    115124
+    16000 |     +6.4% |    5814 |   10715 |          2791 |    114124
+    17000 |     +6.4% |    5841 |   10811 |          2857 |    113124
+    18000 |     +6.5% |    5904 |   10916 |          2954 |    112124
+    19000 |     +6.6% |    5990 |   11150 |          3146 |    111124
+    20000 |     +6.6% |    6003 |   11167 |          3166 |    110124
+    21000 |     +6.6% |    6012 |   11185 |          3186 |    109124
+    22000 |     +6.6% |    6039 |   11222 |          3225 |    108124
+    23000 |     +6.7% |    6112 |   11432 |          3402 |    107124
+    24000 |     +6.7% |    6197 |   11574 |          3543 |    106124
+    25000 |     +6.8% |    6267 |   11750 |          3705 |    105124
+    26000 |     +6.8% |    6344 |   11926 |          3883 |    104124
+    27000 |     +6.9% |    6374 |   11979 |          3923 |    103124
+    28000 |     +6.9% |    6419 |   12037 |          3971 |    102124
+    29000 |     +7.0% |    6506 |   12162 |          4081 |    101124
+    30000 |     +7.2% |    6658 |   12443 |          4359 |    100124
+    31000 |     +7.3% |    6758 |   12630 |          4534 |     99124
+    32000 |     +7.3% |    6763 |   12640 |          4549 |     98124
+    33000 |     +7.3% |    6779 |   12661 |          4571 |     97124
+    34000 |     +7.3% |    6804 |   12695 |          4607 |     96124
+    35000 |     +7.3% |    6875 |   12827 |          4745 |     95124
+    36000 |     +7.4% |    6968 |   13049 |          4960 |     94124
+    37000 |     +7.5% |    7030 |   13249 |          5150 |     93124
+    38000 |     +7.5% |    7101 |   13415 |          5297 |     92124
+    39000 |     +7.6% |    7217 |   13707 |          5598 |     91124
+    40000 |     +7.7% |    7305 |   13839 |          5699 |     90124
+    41000 |     +7.8% |    7368 |   13915 |          5767 |     89124
+    42000 |     +8.1% |    7535 |   14153 |          5935 |     88124
+    43000 |     +8.3% |    7708 |   14423 |          6167 |     87124
+    44000 |     +8.6% |    7975 |   14934 |          6525 |     86124
+    45000 |     +8.9% |    8305 |   15458 |          6929 |     85124
+    46000 |     +9.0% |    8408 |   15629 |          7066 |     84124
+    47000 |     +9.0% |    8411 |   15634 |          7070 |     83124
+    48000 |     +9.0% |    8418 |   15650 |          7086 |     82124
+    49000 |     +9.1% |    8539 |   15882 |          7343 |     81124
+    50000 |     +9.2% |    8674 |   16137 |          7631 |     80124
+    51000 |     +9.2% |    8727 |   16306 |          7810 |     79124
+    52000 |     +9.3% |    8811 |   16494 |          8006 |     78124
+    53000 |     +9.4% |    8851 |   16593 |          8093 |     77124
+    54000 |     +9.5% |    9108 |   16949 |          8450 |     76124
+    55000 |     +9.8% |    9264 |   17166 |          8608 |     75124
+    56000 |    +10.3% |    9534 |   17567 |          8887 |     74124
+    57000 |    +10.3% |    9632 |   17650 |          8972 |     73124
+    58000 |    +10.4% |    9686 |   17768 |          9071 |     72124
+    59000 |    +10.5% |    9772 |   17934 |          9194 |     71124
+    60000 |    +10.5% |    9808 |   18021 |          9271 |     70124
+    61000 |    +10.8% |   10075 |   18372 |          9595 |     69124
+    62000 |    +11.1% |   10334 |   18663 |          9869 |     68124
+    63000 |    +11.1% |   10359 |   18712 |          9912 |     67124
+    64000 |    +11.2% |   10543 |   18979 |         10226 |     66124
+    65000 |    +11.3% |   10739 |   19303 |         10586 |     65124
+    66000 |    +11.7% |   11069 |   19884 |         11118 |     64124
+    67000 |    +12.4% |   11434 |   20456 |         11485 |     63124
+    68000 |    +12.5% |   11516 |   20609 |         11574 |     62124
+    69000 |    +12.6% |   11568 |   20651 |         11617 |     61124
+    70000 |    +12.6% |   11583 |   20684 |         11648 |     60124
+    71000 |    +12.7% |   11666 |   20787 |         11745 |     59124
+    72000 |    +13.2% |   12172 |   21326 |         12257 |     58124
+    73000 |    +13.6% |   12480 |   21648 |         12567 |     57124
+    74000 |    +14.0% |   12920 |   22383 |         13182 |     56124
+    75000 |    +14.8% |   13360 |   23108 |         13648 |     55124
+    76000 |    +15.1% |   13580 |   23372 |         13868 |     54124
+    77000 |    +15.1% |   13616 |   23418 |         13912 |     53124
+    78000 |    +15.7% |   14097 |   23923 |         14402 |     52124
+    79000 |    +16.3% |   14720 |   24640 |         15054 |     51124
+    80000 |    +17.4% |   15363 |   25567 |         15706 |     50124
+    81000 |    +17.9% |   16003 |   26248 |         16380 |     49124
+    82000 |    +18.9% |   16697 |   27210 |         17102 |     48124
+    83000 |    +18.9% |   16698 |   27211 |         17103 |     47124
+    84000 |    +19.2% |   17382 |   27876 |         17803 |     46124
+    85000 |    +19.8% |   18251 |   28745 |         18685 |     45124
+    86000 |    +20.3% |   19197 |   29615 |         19634 |     44124
+    87000 |    +20.8% |   20103 |   30432 |         20544 |     43124
+    88000 |    +21.2% |   20622 |   30940 |         21082 |     42124
+    89000 |    +23.4% |   21129 |   35879 |         21128 |     41124
+    90000 |    +23.4% |   21129 |   35879 |         21128 |     40124
+    91000 |    +23.4% |   21129 |   35879 |         21128 |     39124
+    92000 |    +23.4% |   21129 |   35879 |         21128 |     38124
+    93000 |    +23.4% |   21129 |   35879 |         21128 |     37124
+    94000 |    +23.4% |   21129 |   35879 |         21128 |     36124
+    95000 |    +23.4% |   21129 |   35879 |         21128 |     35124
+    96000 |    +23.4% |   21129 |   35879 |         21128 |     34124
+    97000 |    +23.4% |   21129 |   35879 |         21128 |     33124
+    98000 |    +23.4% |   21129 |   35879 |         21128 |     32124
+    99000 |    +23.4% |   21129 |   35879 |         21128 |     31124
+   100000 |    +23.4% |   21129 |   35879 |         21128 |     30124
+   101000 |    +23.4% |   21129 |   35879 |         21128 |     29124
+   102000 |    +23.4% |   21129 |   35879 |         21128 |     28124
+   103000 |    +23.4% |   21129 |   35879 |         21128 |     27124
+   104000 |    +23.4% |   21129 |   35879 |         21128 |     26124
+   105000 |    +23.4% |   21129 |   35879 |         21128 |     25124
+   106000 |    +23.4% |   21129 |   35879 |         21128 |     24124
+   107000 |    +23.4% |   21129 |   35879 |         21128 |     23124
+   108000 |    +23.4% |   21129 |   35879 |         21128 |     22124
+   109000 |    +23.4% |   21129 |   35879 |         21128 |     21124
+   110000 |    +23.4% |   21129 |   35879 |         21128 |     20124
+   111000 |    +23.4% |   21129 |   35879 |         21128 |     19124
+   112000 |    +23.4% |   21129 |   35879 |         21128 |     18124
+   113000 |    +23.4% |   21129 |   35879 |         21128 |     17124
+   114000 |    +23.4% |   21129 |   35879 |         21128 |     16124
+   115000 |    +23.4% |   21129 |   35879 |         21128 |     15124
+   116000 |    +23.4% |   21129 |   35879 |         21128 |     14124
+   117000 |    +23.4% |   21129 |   35879 |         21128 |     13124
+   118000 |    +23.4% |   21129 |   35879 |         21128 |     12124
+   119000 |    +23.4% |   21129 |   35879 |         21128 |     11124
+   120000 |    +23.4% |   21129 |   35879 |         21128 |     10124
+   121000 |    +23.4% |   21129 |   35879 |         21128 |      9124
+   122000 |    +23.4% |   21129 |   35881 |         21130 |      8124
+   123000 |    +23.4% |   21129 |   35915 |         21164 |      7124
+   124000 |    +23.4% |   21129 |   35923 |         21172 |      6124
+   125000 |    +23.4% |   21129 |   35963 |         21212 |      5124
+   126000 |    +23.4% |   21129 |   35966 |         21215 |      4124
+   127000 |    +23.4% |   21129 |   35971 |         21220 |      3124
+   128000 |    +23.4% |   21129 |   35983 |         21232 |      2124
+   129000 |    +23.4% |   21129 |   35983 |         21232 |      1124
+   130000 |    +23.5% |   21225 |   36090 |         21349 |       124
+    final |    +23.5% |   21226 |   36093 |         21352 |         0
+---------------------------------------------------------------------
+[INFO RSZ-0034] Found 21506 slew violations.
+[INFO RSZ-0035] Found 1057 fanout violations.
+[INFO RSZ-0036] Found 5190 capacitance violations.
+[INFO RSZ-0039] Resized 21226 instances.
+[INFO RSZ-0038] Inserted 36093 buffers in 21352 nets.
+[INFO RSZ-0504] Runtime: 325.27s
++ detailed_placement -max_displacement  500 100 
+[INFO DPL-0006] Core area: 4144154.57 um^2
+[INFO DPL-0007] Movable instances area: 2580974.11 um^2
+[INFO DPL-0008] Fixed instances area within core: 79748.99 um^2
+[INFO DPL-0009] Utilization: 64.2%
+[INFO DPL-0005] Diamond search max displacement: +/- 1086 sites horizontally, +/- 36 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-1086 sites, +/-36 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 226862 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |     193044 |     29476 |    157735
+        1 |      97318 |      9264 |     83072
+        2 |      70973 |      5967 |     59852
+        3 |      55435 |      4593 |     47776
+        4 |      44560 |      3898 |     39133
+        5 |      37300 |      3488 |     32859
+        6 |      32355 |      3179 |     28650
+        7 |      29125 |      3029 |     25641
+        8 |      26614 |      2792 |     23597
+        9 |      24431 |      2677 |     21613
+       10 |      22690 |      2532 |     20029
+       20 |      14872 |      1894 |     12939
+       30 |      12437 |      1617 |     10799
+       40 |       9994 |      1402 |      8565
+       50 |       8695 |      1215 |      7465
+       60 |       7343 |      1023 |      6320
+       70 |       5981 |       851 |      5130
+       80 |       5203 |       699 |      4471
+       90 |       4368 |       614 |      3754
+      100 |       3457 |       513 |      2944
+      110 |       3146 |       424 |      2722
+      120 |       2380 |       348 |      2032
+      130 |       2183 |       307 |      1876
+      140 |       1896 |       256 |      1640
+      150 |       1704 |       234 |      1470
+      160 |       1463 |       185 |      1278
+      170 |       1306 |       176 |      1109
+      180 |        981 |       145 |       836
+      190 |        897 |       125 |       772
+      200 |        945 |       115 |       830
+      210 |        714 |       100 |       614
+      220 |        516 |        80 |       436
+      230 |        477 |        71 |       406
+      240 |        561 |        63 |       498
+      250 |        400 |        62 |       338
+      260 |        307 |        53 |       254
+      270 |        315 |        39 |       276
+      280 |        242 |        34 |       208
+      290 |        190 |        26 |       164
+      300 |        171 |        27 |       144
+      310 |        140 |        20 |       120
+      320 |        123 |        15 |       108
+      330 |        111 |        13 |        98
+      340 |         62 |         8 |        54
+      350 |         60 |        12 |        48
+      360 |         84 |        12 |        72
+      370 |        100 |        16 |        84
+      380 |        144 |        14 |       130
+      390 |        155 |        17 |       138
+      399 |        121 |        11 |       110
+Negotiation phase 2: isolation point active, 1000 iterations.
+      400 |         93 |         9 |        84
+      410 |          4 |         2 |         2
+      411 |          4 |         2 |         2
+[WARNING DPL-0702] Negotiation phase 2: violations stuck at 4 for 3 consecutive iterations. Using diamond search for 2 remaining illegal cells.
+diamond recovery: recovered 1/2 stuck cells.
+[INFO DPL-0500] Runtime: 259.41s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves              398927
+total displacement     707613.2 u
+average displacement        3.1 u
+max displacement          103.2 u
+original HPWL        27647699.9 u
+legalized HPWL       28135828.0 u
+delta HPWL                    2 %
+
+[INFO DPL-0020] Mirrored 57297 instances
+[INFO DPL-0021] HPWL before          28135828.0 u
+[INFO DPL-0022] HPWL after           28020572.9 u
+[INFO DPL-0023] HPWL delta               -0.4 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 144612 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                        Count         Area
+  Fill cell                               1496      5615.39
+  Tap cell                               59250     74133.60
+  Buffer                                 13884     78640.42
+  Timing Repair Buffer                   36153    448711.60
+  Inverter                                1390      5225.01
+  Sequential cell                        42281   1263111.42
+  Multi-Input combinational cell         72408    785285.65
+  Total                                 226862   2660723.09
+Writing OpenROAD database to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/32-openroad-repairdesignpostgpl/riscv.odb'…
+Writing netlist to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/32-openroad-repairdesignpostgpl/riscv.nl.v'…
+Writing powered netlist to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/32-openroad-repairdesignpostgpl/riscv.pnl.v'…
+Writing layout to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/32-openroad-repairdesignpostgpl/riscv.def'…
+Writing timing constraints to '/foss/designs/rv32i_rtl2gds/states/S10_full_flow_after_fix/runs/s10_full/32-openroad-repairdesignpostgpl/riscv.sdc'…
