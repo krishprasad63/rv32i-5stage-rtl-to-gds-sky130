@@ -1,0 +1,10 @@
+runs/
+*.lib
+*.log
+*.odb
+*.vvp
+__pycache__/
+gls/net*/
+gls/bad/
+gls/planted.v
+gl_first.v

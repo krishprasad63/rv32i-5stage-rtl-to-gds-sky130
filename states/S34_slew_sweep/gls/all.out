@@ -1,0 +1,60 @@
+tb_add_rtype PASS GL cycles 71 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_array_sum PASS GL cycles 66 different 1 unknown 0 memory 0
+GLDIFF 74000 core 0000000a netlist 00000000
+tb_add PASS GL cycles 71 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_branch_flush PASS GL cycles 46 different 1 unknown 0 memory 0
+tb_bne PASS GL cycles 80 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_bne_x4 PASS GL cycles 36 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_branch_loop GL cycles 81 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_bubble_sort PASS GL cycles 870 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000028 netlist 00000000
+tb_bubble_sort_v2 PASS GL cycles 862 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000028 netlist 00000000
+tb_compare_loop PASS GL cycles 60 different 0 unknown 0 memory 0
+tb_dual_load_branch PASS GL cycles 46 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000064 netlist 00000000
+tb_factorial PASS GL cycles 55 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_fibonacci GL cycles 267 different 0 unknown 0 memory 0
+tb_forwarding_chain PASS GL cycles 24 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_forwarding PASS GL cycles 34 different 1 unknown 0 memory 0
+GLDIFF 74000 core 0000000a netlist 00000000
+tb_load_use_hazard PASS GL cycles 39 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000019 netlist 00000000
+tb_loop_blt PASS GL cycles 40 different 0 unknown 0 memory 0
+tb_lw_sw_address PASS GL cycles 115 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000037 netlist 00000000
+tb_loop PASS GL cycles 39 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_lw_sw PASS GL cycles 115 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000037 netlist 00000000
+tb_move PASS GL cycles 66 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000009 netlist 00000000
+tb_mul_rtype PASS GL cycles 71 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_mul_x2 PASS GL cycles 81 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_sub_forwarding PASS GL cycles 32 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_riscv GL cycles 13 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_unconditional_swap PASS GL cycles 55 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000028 netlist 00000000
+testing_loop GL cycles 56 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000005 netlist 00000000
+tb_blt PASS GL cycles 44 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000028 netlist 00000000
+tb_compare_swap PASS GL cycles 62 different 1 unknown 0 memory 0
+GLDIFF 74000 core 00000028 netlist 00000000
+tb_rand_1 GL cycles 420 different 0 unknown 0 memory 0
+tb_rand_2 GL cycles 420 different 0 unknown 0 memory 0
+tb_rand_3 GL cycles 420 different 0 unknown 0 memory 0
+tb_rand_5 GL cycles 420 different 0 unknown 0 memory 0
+tb_rand_4 GL cycles 420 different 0 unknown 0 memory 0

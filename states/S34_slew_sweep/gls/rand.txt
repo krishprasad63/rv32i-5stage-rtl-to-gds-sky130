@@ -1,0 +1,5 @@
+gls/tb_rand_1.v
+gls/tb_rand_2.v
+gls/tb_rand_3.v
+gls/tb_rand_4.v
+gls/tb_rand_5.v

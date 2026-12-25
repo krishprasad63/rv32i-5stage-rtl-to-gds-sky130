@@ -1,0 +1,11 @@
+chip speed           setup    hold | slew: logic  ram | cap: logic  ram | fanout
+max_ff_n40C_1v95     22.24   0.046 |           0    0 |          0    0 |      0
+max_ss_100C_1v60     18.37   0.657 |           0    0 |          0    0 |      0
+max_tt_025C_1v80     21.20   0.220 |           0    0 |          0    0 |      0
+min_ff_n40C_1v95     22.38   0.041 |           0    0 |          0    0 |      0
+min_ss_100C_1v60     18.63   0.629 |           0    0 |          0    0 |      0
+min_tt_025C_1v80     21.37   0.210 |           0    0 |          0    0 |      0
+nom_ff_n40C_1v95     22.30   0.044 |           0    0 |          0    0 |      0
+nom_ss_100C_1v60     18.46   0.643 |           0    0 |          0    0 |      0
+nom_tt_025C_1v80     21.27   0.216 |           0    0 |          0    0 |      0
+slowest path mem_stage.bank0 to _21221_ cells 26 | buf_2 x8 2.6, buf_8 x4 1.1, clkbuf_8 x3 0.9, buf_6 x2 0.7, mux2_2 x1 0.6, clkbuf_16 x2 0.6, buf_12 x2 0.5

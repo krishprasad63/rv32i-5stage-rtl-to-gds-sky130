@@ -1,0 +1,15 @@
+  Magic DRC           0
+  KLayout DRC         0
+  LVS differences     0
+  GDS compare (XOR)   0
+  illegal overlaps    0
+  routing errors      0
+  antenna nets        0
+  disconnected pins   0
+  power grid          0
+  setup violations    0
+  hold violations     0
+  slew                0
+  capacitance         0
+  fanout              0
+RESULT: everything is 0

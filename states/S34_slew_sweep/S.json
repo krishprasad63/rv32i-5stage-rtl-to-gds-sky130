@@ -1,0 +1,157 @@
+{
+  "DESIGN_NAME": "riscv",
+  "VERILOG_FILES": [
+    "/foss/designs/rv32i_rtl2gds/Design Sources/alu_riscv.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/control_unit.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/decode_stage.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/ex_mem_register.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/execute_stage.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/forwarding_unit.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/hazard_detection_unit.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/id_ex_register.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/if_id_register.v",
+    "/foss/designs/rv32i_rtl2gds/Design Sources/mem_wb_register.v",
+    "/foss/designs/rv32i_rtl2gds/states/S34_slew_sweep/mul/V1/shift_add_mul.v",
+    "/foss/designs/rv32i_rtl2gds/states/S17_both_macros/rtl_copy/fetch_stage.v",
+    "/foss/designs/rv32i_rtl2gds/states/S17_both_macros/rtl_copy/program_counter.v",
+    "/foss/designs/rv32i_rtl2gds/states/S17_both_macros/rtl_copy/instruction_memory_sram.v",
+    "/foss/designs/rv32i_rtl2gds/states/S17_both_macros/rtl_copy/memory_stage_sram.v",
+    "/foss/designs/rv32i_rtl2gds/states/S17_both_macros/rtl_copy/riscv.v"
+  ],
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 50,
+  "MACROS": {
+    "sky130_sram_1kbyte_1rw1r_32x256_8": {
+      "gds": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/gds/sky130_sram_1kbyte_1rw1r_32x256_8.gds"
+      ],
+      "lef": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_1kbyte_1rw1r_32x256_8.lef"
+      ],
+      "vh": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/verilog/sky130_sram_1kbyte_1rw1r_32x256_8.v"
+      ],
+      "lib": {
+        "*": [
+          "/foss/designs/rv32i_rtl2gds/states/S24_gate4_routing/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+        ]
+      },
+      "instances": {
+        "fetch.m2.macro": {
+          "location": [
+            50,
+            566.54
+          ],
+          "orientation": "N"
+        }
+      }
+    },
+    "sky130_sram_2kbyte_1rw1r_32x512_8": {
+      "gds": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/gds/sky130_sram_2kbyte_1rw1r_32x512_8.gds"
+      ],
+      "lef": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/lef/sky130_sram_2kbyte_1rw1r_32x512_8.lef"
+      ],
+      "vh": [
+        "/foss/pdks/sky130A/libs.ref/sky130_sram_macros/verilog/sky130_sram_2kbyte_1rw1r_32x512_8.v"
+      ],
+      "lib": {
+        "*": [
+          "/foss/designs/rv32i_rtl2gds/states/S24_gate4_routing/sky130_sram_2kbyte_1rw1r_32x512_8_TT_1p8V_25C.lib"
+        ]
+      },
+      "instances": {
+        "mem_stage.bank0": {
+          "location": [
+            50,
+            50
+          ],
+          "orientation": "N"
+        },
+        "mem_stage.bank1": {
+          "location": [
+            783.1,
+            50
+          ],
+          "orientation": "N"
+        }
+      }
+    }
+  },
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [
+    0,
+    0,
+    1520,
+    1020
+  ],
+  "STA_CORNERS": [
+    "nom_tt_025C_1v80",
+    "nom_ss_100C_1v60",
+    "nom_ff_n40C_1v95"
+  ],
+  "PDN_MACRO_CONNECTIONS": [
+    "fetch.m2.macro VPWR VGND vccd1 vssd1",
+    "mem_stage.bank0 VPWR VGND vccd1 vssd1",
+    "mem_stage.bank1 VPWR VGND vccd1 vssd1"
+  ],
+  "PL_TARGET_DENSITY_PCT": 40,
+  "DESIGN_REPAIR_MAX_SLEW_PCT": 25,
+  "DESIGN_REPAIR_MAX_CAP_PCT": 25,
+  "DESIGN_REPAIR_MAX_WIRE_LENGTH": 500,
+  "RUN_POST_GRT_DESIGN_REPAIR": true,
+  "GRT_DESIGN_REPAIR_MAX_SLEW_PCT": 15,
+  "GRT_DESIGN_REPAIR_MAX_CAP_PCT": 15,
+  "MAX_CAPACITANCE_CONSTRAINT": 0.2,
+  "LAYERS_RC": {
+    "*": {
+      "met1": {
+        "res": 0.0014,
+        "cap": 0.000191
+      },
+      "met2": {
+        "res": 0.00123,
+        "cap": 0.000162
+      },
+      "met3": {
+        "res": 0.00037,
+        "cap": 0.000232
+      },
+      "met4": {
+        "res": 0.00027,
+        "cap": 0.000179
+      },
+      "met5": {
+        "res": 0.00022,
+        "cap": 0.00026
+      }
+    }
+  },
+  "SIGNAL_WIRE_RC_LAYERS": [
+    "met1",
+    "met2",
+    "met3",
+    "met4"
+  ],
+  "CLOCK_WIRE_RC_LAYERS": [
+    "met1",
+    "met2",
+    "met3",
+    "met4"
+  ],
+  "EXTRA_EXCLUDED_CELLS": [
+    "sky130_fd_sc_hd__clkdlybuf4s*",
+    "sky130_fd_sc_hd__dlygate4sd*",
+    "sky130_fd_sc_hd__dlymetal6s*"
+  ],
+  "RSZ_DONT_TOUCH_RX": "^ramnet_",
+  "STA_THREADS": 3,
+  "MAX_FANOUT_CONSTRAINT": 9,
+  "PL_RESIZER_SETUP_SLACK_MARGIN": 1.0,
+  "PL_RESIZER_HOLD_SLACK_MARGIN": 0.05,
+  "GRT_ANTENNA_REPAIR_DIODE_ONLY": true,
+  "GRT_ANTENNA_REPAIR_MARGIN": 30,
+  "GRT_ANTENNA_REPAIR_ITERS": 5,
+  "GRT_ALLOW_CONGESTION": true
+}
