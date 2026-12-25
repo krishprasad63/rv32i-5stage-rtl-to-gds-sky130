@@ -1,193 +1,169 @@
-# RISC-V RV32I 5-Stage Pipelined Processor with Forwarding and Hazard Detection (Verilog)
+# RV32I 5-Stage Pipelined Processor: RTL to GDS on SKY130
 
-A modular 32-bit pipelined processor implementing a subset of the RV32I instruction set architecture in Verilog HDL. The design follows the classic five-stage pipeline (IF, ID, EX, MEM, WB) and resolves data hazards in hardware through a forwarding unit and a load-use hazard detection unit. Control hazards are handled by flushing the pipeline when a branch is taken.
+A 32-bit, five-stage pipelined RISC-V processor, taken from Verilog to a finished chip layout (GDS) with open-source tools and the SkyWater 130 nm process (sky130A).
 
-This repository is the second version of the processor. The earlier version had no hazard handling and relied on manually inserted NOP instructions; this version resolves ALU data dependencies, load-use hazards and taken branches in hardware.
+The final layout passes routing, DRC, LVS, antenna, slew, capacitance and fanout checks with 0 errors. It meets setup and hold timing at 20 MHz at all 9 timing corners. The limits of these checks are listed under "Known limits" below.
 
-The design is developed and verified using Xilinx Vivado behavioral simulation.
+![Layout of the chip][chip]
 
----
-
-## Features
-
-- 32-bit, five-stage pipeline: Instruction Fetch, Instruction Decode, Execute, Memory Access, Write Back
-- Pipeline registers between stages: IF/ID, ID/EX, EX/MEM, MEM/WB
-- Data forwarding unit (EX/MEM to EX and MEM/WB to EX paths)
-- Load-use hazard detection unit with pipeline stall and bubble insertion
-- Branch handling with IF/ID and ID/EX flush on a taken branch
-- 32-register register file with register x0 hardwired to zero
-- ALU with arithmetic, logical, shift and comparison operations
-- Shift-and-add multiplier for the MUL instruction
-- Word-addressed data memory (1K words) and byte-organised instruction memory
-- Dedicated hazard testbenches (forwarding, forwarding chain, load-use, branch flush) and program-level tests (Fibonacci, factorial, array sum, bubble sort)
-- Testbenches that report register and memory contents with PASS/FAIL checking; the compare-and-swap test also reports pipeline statistics (cycles, forwarding events, stalls, flushes)
+This repository records the whole path, including the runs that failed and how each problem was solved. The original processor, developed and simulated in Xilinx Vivado, is in [riscv-rv32i-processor-mk2][original].
 
 ---
 
-## Pipeline Architecture
+## Final result (state S34)
 
-| Stage | Function |
-| ----- | -------- |
-| IF  | Fetches the instruction at the program counter; the program counter can be held during a stall |
-| ID  | Decodes the instruction, reads the register file, generates control signals and the immediate; hazard detection is performed here |
-| EX  | ALU operation, branch condition evaluation and branch target calculation; forwarded operands are selected here |
-| MEM | Data memory read or write |
-| WB  | Selects between ALU result and memory data and writes the result to the register file |
+| Item | Value |
+| ---- | ----- |
+| Process | SkyWater 130 nm, sky130A, sky130_fd_sc_hd cells |
+| Clock | 50 ns (20 MHz) |
+| Die | 1520 x 1020 um (1.55 mm2) |
+| On-chip memory | 1 KB instruction, 4 KB data (three SRAM macros) |
+| Flip-flops | 1,276 |
+| Total wire length | 1.24 m |
+| Power, typical corner | 6.24 mW (tool estimate) |
 
-### Data Hazard Handling
+| Check | Errors |
+| ----- | ------ |
+| Magic DRC (foundry memory arrays left out) | 0 |
+| KLayout DRC | 0 |
+| LVS (memories as black boxes) | 0 |
+| GDS compare (XOR) | 0 |
+| Routing, antenna, disconnected pins, power grid | 0 |
+| Setup and hold, 9 corners | 0 |
+| Slew, capacitance, fanout, 9 corners | 0 |
 
-**Forwarding unit** (`forwarding_unit.v`). Compares the source registers of the instruction in EX with the destination registers of the instructions in MEM and WB, and selects the operand source for each ALU input:
+| Timing | Worst slack | Corner |
+| ------ | ----------- | ------ |
+| Setup | +18.37 ns | max_ss_100C_1v60 |
+| Hold | +0.041 ns | min_ff_n40C_1v95 |
 
-| Select | Source |
-| ------ | ------ |
-| 2'b00 | Register file value read in ID |
-| 2'b10 | ALU result from the EX/MEM register |
-| 2'b01 | Write-back data from the MEM/WB stage |
-
-The EX/MEM path has priority over the MEM/WB path, writes to x0 are never forwarded, and the store data is forwarded as well, so a store can use a result produced by the immediately preceding instruction.
-
-**Hazard detection unit** (`hazard_detection_unit.v`). A load whose result is used by the next instruction cannot be forwarded in time. The unit detects this load-use case, holds the program counter and the IF/ID register for one cycle, and zeroes the control signals entering ID/EX so that a bubble is inserted. The dependent instruction then receives the loaded value through forwarding.
-
-### Control Hazard Handling
-
-Branches are resolved in the EX stage. When BEQ, BNE, BLT or BGE is taken, the program counter is redirected to the branch target and the instructions in the IF/ID and ID/EX registers are flushed.
+The layout file is [riscv.gds.gz][gds], the reports are in [reports][reports], and the full story of this step is in [NOTES.md][notes].
 
 ---
 
-## Supported Instructions
+## Processor
+
+- Five stages: Instruction Fetch, Decode, Execute, Memory Access, Write Back
+- Forwarding from EX/MEM and MEM/WB to the Execute stage, also for store data
+- Load-use hazard detection with a one-cycle stall
+- Flush of the wrong instructions when a branch is taken
+- 32 registers, with x0 always zero
+- Shift-and-add multiplier for MUL
 
 | Type | Instructions |
 | ---- | ------------ |
 | Arithmetic | ADD, SUB, ADDI |
-| Logical | AND, OR, XOR, NOR, ANDI, ORI, XORI |
+| Logical | AND, OR, XOR, ANDI, ORI, XORI |
 | Shift | SLL, SRL, SRA, SLLI, SRLI, SRAI |
 | Comparison | SLT, SLTI |
-| Multiplication | MUL (shift-and-add multiplier) |
+| Multiplication | MUL |
 | Memory | LW, SW |
 | Branch | BEQ, BNE, BLT, BGE |
 
-This is a subset of RV32I; the complete instruction set is not implemented.
+This is a subset of RV32I (23 instructions) plus MUL. JAL, JALR, LUI, AUIPC, byte and halfword memory access, and unsigned comparisons are not implemented.
 
 ---
 
-## Repository Structure
+## From the original core to the chip
 
-```text
-Design Sources/
-├── riscv.v                    Top-level module
-├── fetch_stage.v
-├── program_counter.v
-├── instruction_memory.v
-├── if_id_register.v
-├── decode_stage.v
-├── control_unit.v
-├── register_file.v
-├── hazard_detection_unit.v
-├── id_ex_register.v
-├── forwarding_unit.v
-├── execute_stage.v
-├── alu_riscv.v
-├── shift_add_mul.v
-├── ex_mem_register.v
-├── memory_stage.v
-├── mem_wb_register.v
-├── write_back_stage.v
-├── writeback_stage.v
-├── tb_blt.v                   Branch-less-than testbench
-└── tb_compare_swap.v          Compare-and-swap testbench (bubble sort kernel)
+| Problem found | Solution |
+| ------------- | -------- |
+| Synthesis failed because reset and flush shared one asynchronous condition | Reset is checked first, flush second (S04) |
+| 33 jump wires had no driver | Tied to zero, because jumps are not implemented (S08) |
+| Memories built from flip-flops: 42,281 flip-flops, and routing stopped because of congestion (S10) | Three SRAM macros, 1,276 flip-flops (S13 to S24) |
+| 13.6 million Magic DRC errors, all inside the SRAM macros | Traced to foundry memory cell rules and a GDS reading effect. Only the memory arrays are left out of the check, and a planted error is still found (S31 to S33) |
+| Slow corner missed 50 ns by 27 ns | One line of the multiplier rewritten, proven equal with a SAT solver (S34) |
+| 3,209 slew, 207 capacitance, 85 fanout violations and 10 antenna nets | Measured wire values, repair at three corners, stronger drivers (S34) |
 
-Testbenches/
-├── tb_riscv.v
-├── tb_add.v
-├── tb_add_rtype.v
-├── tb_move.v
-├── tb_lw_sw.v
-├── tb_lw_sw_address.v
-├── tb_mul_rtype.v
-├── tb_mul_x2.v
-├── tb_forwarding.v
-├── tb_forwarding_chain.v
-├── tb_sub_forwarding.v
-├── tb_load_use_hazard.v
-├── tb_branch_flush.v
-├── tb_dual_load_branch.v
-├── tb_bne.v
-├── tb_bne_x4.v
-├── tb_branch_loop.v
-├── tb_loop.v
-├── tb_loop_blt.v
-├── tb_compare_loop.v
-├── tb_unconditional_swap.v
-├── testing_loop.v
-├── tb_fibonacci.v
-├── tb_factorial.v
-├── tb_array_sum.v
-└── tb_bubble_sort.v
-```
+---
+
+## Repository structure
+
+    Design Sources/   Verilog of the processor and two testbenches
+    Testbenches/      27 test programs
+    states/           One folder per step, S00 to S34
+
+Each main step has its own folder in `states/` and a git tag with the same number. A few numbers in between were reading steps without a tag. Its `NOTES.md` explains the goal, what was run, the evidence, the difficulty, the options, the change, the result and the open points.
+
+| States | Content |
+| ------ | ------- |
+| S00 to S02 | Original core, all tests in Icarus Verilog, one test program corrected |
+| S03 to S06 | First synthesis and the fixes it needed |
+| S07 to S12 | Full flow with flip-flop memories, stopped by congestion, and its diagnosis |
+| S13 to S18 | Change to SRAM macros, simulation and synthesis |
+| S19 to S24 | Placement, clock tree and routing with the macros |
+| S25 to S27 | Extraction, timing, first GDS, DRC and LVS |
+| S28 to S33 | Study of the remaining violations, Magic DRC brought to 0 |
+| S34 | Final clean layout |
+
+The final chip uses the files in `Design Sources/` together with changed copies: the memory and fetch files in `states/S17_both_macros/rtl_copy/` and the multiplier in `states/S34_slew_sweep/mul/V1/`.
 
 ---
 
 ## Verification
 
-Each testbench loads a program into instruction memory, runs the processor and reports the final register and memory contents. Some testbenches still contain NOP instructions carried over from the first version of the processor; they remain valid because NOPs do not change processor state.
+- All 29 test programs pass in Icarus Verilog. 25 check themselves, and the other 4 are checked by the script in `states/S14_verdict_script/`.
+- The final routed netlist was simulated next to the original core with these 29 programs and 5 random ones. There were 0 differences.
+- As a control, one wrong gate was planted in the netlist. All 5 random programs found it.
 
-| Area | Testbenches |
-| ---- | ----------- |
-| Arithmetic and register operations | tb_add, tb_add_rtype, tb_move |
-| Load and store | tb_lw_sw, tb_lw_sw_address |
-| Multiplication | tb_mul_rtype, tb_mul_x2 |
-| Data forwarding | tb_forwarding, tb_forwarding_chain, tb_sub_forwarding |
-| Load-use hazard and stalls | tb_load_use_hazard, tb_dual_load_branch |
-| Branches, flush and loops | tb_bne, tb_bne_x4, tb_branch_flush, tb_branch_loop, tb_loop, tb_loop_blt, tb_compare_loop, testing_loop, tb_blt |
-| Programs | tb_fibonacci, tb_factorial, tb_array_sum, tb_bubble_sort |
-| Compare and swap | tb_unconditional_swap, tb_compare_swap |
-
-The bubble sort test sorts the array {40, 10, 30, 20, 50} into {10, 20, 30, 40, 50} and still places NOP instructions after load instructions.
-
-`tb_compare_swap` reports the final register and memory values against the expected values with a PASS/FAIL result, followed by pipeline statistics: total cycles, forwarding events, pipeline stalls and pipeline flushes.
+These simulations check the function without wire delays. Timing is checked separately with static timing analysis.
 
 ---
 
-## Running the Simulation
+## Tools
 
-1. Launch Xilinx Vivado and create a new RTL project.
-2. Add all files from `Design Sources` as design sources. Exclude `tb_blt.v` and `tb_compare_swap.v` from synthesis sources and add them as simulation sources.
-3. Add the required testbench from `Testbenches` as a simulation source.
-4. Set the chosen testbench as the top module for simulation.
-5. Run Behavioral Simulation and inspect the waveform and the console report.
+| Task | Tool |
+| ---- | ---- |
+| Environment | IIC-OSIC-TOOLS 2026.11 (Docker) |
+| Flow | LibreLane |
+| Synthesis | Yosys |
+| Placement, clock tree, routing, timing | OpenROAD, OpenSTA |
+| GDS and DRC | Magic, KLayout |
+| LVS | Netgen |
+| Simulation | Icarus Verilog |
+| Original development | Xilinx Vivado |
+
+### Open the layout
+
+Inside the IIC-OSIC-TOOLS container, from the root of this repository:
+
+    gunzip -k states/S34_slew_sweep/final/riscv.gds.gz
+    klayout states/S34_slew_sweep/final/riscv.gds
+
+### Repeat the flow
+
+The settings and scripts of every step are in its state folder. Select the process first with `sak-pdk sky130A`. The scripts expect the repository at `/foss/designs/rv32i_rtl2gds`. The final layout was built in several rounds that continue from earlier runs. Those run folders are too large for git, so S34 does not repeat with a single command.
 
 ---
 
-## Development Environment
+## Known limits
 
-| Component | Tool |
-| --------- | ---- |
-| HDL | Verilog |
-| Simulation | Xilinx Vivado |
-| ISA | RISC-V RV32I (implemented subset) |
+- This is a finished core layout, not a chip ready for manufacturing. It has no I/O pads, and its 133 signal pins would need a small serial loader.
+- Magic DRC leaves out the two foundry memory arrays, and the spacing at their edges is not checked.
+- LVS compares the SRAM macros as black boxes.
+- The SRAM timing model exists only for the typical corner.
+- Reset must be held while a program is loaded.
 
----
+## Future work
 
-## Future Work
-
-- Complete RV32I instruction set (JAL, JALR, LUI, AUIPC, byte and halfword memory access)
-- Branch prediction
-- Instruction and data caches
-- UART interface
-- FPGA synthesis and hardware deployment
+- New SRAM macros, a serial loader and I/O pads for a real tape-out
+- The missing RV32I instructions
+- Simulation with real wire delays
 
 ---
 
 ## Author
 
-**Krish Prasad**
-
-Electronics and Communication Engineering
+**Krish Prasad**, Electronics and Communication Engineering
 
 Contact: krishprasad.kp7@gmail.com
-
----
 
 ## License
 
 This project is intended for educational, academic and research purposes. Appropriate acknowledgment is appreciated if it is used as a reference.
+
+[chip]: states/S34_slew_sweep/reports/chip.png
+[gds]: states/S34_slew_sweep/final/riscv.gds.gz
+[reports]: states/S34_slew_sweep/reports
+[notes]: states/S34_slew_sweep/NOTES.md
+[original]: https://github.com/krishprasad63/riscv-rv32i-processor-mk2
