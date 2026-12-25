@@ -1,0 +1,9 @@
+magic
+tech sky130A
+magscale 1 2
+timestamp 1
+<< comment >>
+rect 0 0 2 2
+<< properties >>
+string LEFview TRUE
+<< end >>

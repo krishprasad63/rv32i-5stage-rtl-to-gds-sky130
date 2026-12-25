@@ -1,0 +1,3 @@
+360 Metal1 spacing < 28 (met1.2)
+348 Metal1 width < 28 (met1.1)
+162 Metal1 minimum area < 3320 (met1.6)
