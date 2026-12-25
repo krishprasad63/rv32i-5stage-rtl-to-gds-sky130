@@ -1,0 +1,25 @@
+SECT 7 pnand2
+SECT    1 All nwells must contain metal-connected N+ taps (nwell.4)
+SECT    3 P-diff distance to N-tap must be < 15.0um (LU.3)
+SECT    3 N-diff distance to P-tap must be < 15.0um (LU.2)
+SECT 9 pnand3
+SECT    1 All nwells must contain metal-connected N+ taps (nwell.4)
+SECT    4 P-diff distance to N-tap must be < 15.0um (LU.3)
+SECT    4 N-diff distance to P-tap must be < 15.0um (LU.2)
+SECT 28 pinv_10
+SECT    14 P-diff distance to N-tap must be < 15.0um (LU.3)
+SECT    14 N-diff distance to P-tap must be < 15.0um (LU.2)
+SECT 26 pinv_20
+SECT    13 P-diff distance to N-tap must be < 15.0um (LU.3)
+SECT    13 N-diff distance to P-tap must be < 15.0um (LU.2)
+SECT 0 control_logic_rw
+SECT 0 control_logic_r
+SECT 0 data_dff
+SECT 0 wmask_dff
+SECT 0 row_addr_dff
+SECT 0 col_addr_dff
+SECT 0 port_data
+SECT 0 port_data_0
+SECT 0 port_address
+SECT 0 port_address_0
+SECT ALLDONE

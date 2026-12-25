@@ -1,0 +1,6 @@
+imem_1KB array x 188.2-392.6 y 650.4-907.0 inside 2830837 outside 164
+bank1_2KB array x 923.4-1327.4 y 147.3-403.9 inside 5417221 outside 289
+bank0_2KB array x 190.3-594.3 y 148.9-403.9 inside 5379334 outside 193
+OUT 289 bank1_2KB | Can't overlap those layers
+OUT 193 bank0_2KB | Can't overlap those layers
+OUT 164 imem_1KB | Can't overlap those layers

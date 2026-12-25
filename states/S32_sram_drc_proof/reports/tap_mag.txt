@@ -1,0 +1,6 @@
+TAP contact_28 checked
+TAP delay_chain checked
+TAP control_logic_r checked
+TAP control_logic_rw checked
+TAP macro spots tested 164 with errors 0
+TAP ALLDONE

@@ -1,0 +1,13 @@
+TAP contact_28 1 N-well spacing < 1.27um (nwell.2a)
+TAP contact_28 1 N-well width < 0.84um (nwell.1)
+TAP contact_28 13 N-well overlap of N-tap < 0.18um (diff/tap.10)
+TAP contact_28 checked
+TAP delay_chain 45 Can't overlap those layers
+TAP delay_chain checked
+TAP control_logic_r 68 Can't overlap those layers
+TAP control_logic_r checked
+TAP control_logic_rw 72 Can't overlap those layers
+TAP control_logic_rw checked
+TAP macro spots tested 164 with errors 164
+TAP macro rule 164 Can't overlap those layers
+TAP ALLDONE
